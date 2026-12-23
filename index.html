@@ -4,66 +4,23 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Ivan Chen is a designer from San Francisco passionate about shaping a more sustainable future through thoughtful design. View portfolio of brand, UX, and web experimental projects." />
+    <title>Ivan Chen — Designer</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>🌎</text></svg>" />
 
-
-    <script language=javascript>
-      var title = new MovingTitle(" Ivan Chen is a designer from San Francisco.", 110, 50);
-      title.init();
-      function MovingTitle(writeText, interval, visibleLetters) {
-        var _instance = {};
-        var _currId = 0;
-        var _numberOfLetters = writeText.length;
-        function updateTitle() {
-          _currId += 1;
-          if (_currId > _numberOfLetters - 1) {
-            _currId = 0;
-          }
-          var startId = _currId;
-          var endId = startId + visibleLetters;
-          var finalText;
-          if (endId < _numberOfLetters - 1) {
-            finalText = writeText.substring(startId, endId);
-          } else {
-            var cappedEndId = _numberOfLetters;
-            endId = endId - cappedEndId;
-            finalText = writeText.substring(startId, cappedEndId) + writeText.substring(0, endId);
-          }
-          document.title = finalText;
-        }
-        _instance.init = function() {
-          setInterval(updateTitle, interval);
-        };
-        return _instance;
-      }
-    </script>
-
-
-  <title>🌴🌴🌴ivan🌴🌴🌴</title>
-  <link
-    rel="icon"
-    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>🌎</text></svg>"
-  />
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-    <!-- Material Symbols -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-    <!-- import the webpage's stylesheet -->
     <link rel="stylesheet" href="css/index.css" />
 
-    <!-- import the webpage's javascript file -->
+    <script src="js/moving-title.js" data-title=" Ivan Chen is a designer from San Francisco." defer></script>
   </head>
 
   <body>
-    <!-- Skip to main content link for keyboard users -->
     <a href="#main-content" class="skip-link">Skip to main content</a>
 
     <div class="parent">
-      <nav class="div1" aria-label="Portfolio navigation" role="navigation">
+      <nav class="div1" aria-label="Portfolio navigation">
         <h1>WORK</h1>
 
         <section aria-labelledby="brand-heading">
@@ -72,6 +29,7 @@
             <li><a href="carbon.html">Carbon Inc</a></li>
             <li><a href="cve.html">Common Vulnerabilities and Exposures</a></li>
             <li><a href="form.html">Form Energy</a></li>
+            <li><a href="takara.html">Takara Bio: New Lab Start Up Program</a></li>
           </ul>
         </section>
 
@@ -79,7 +37,7 @@
           <h2 id="ux-heading" class="subheader">USER EXPERIENCE</h2>
           <ul>
             <li><a href="acssa.html">Alameda County Social Services Portal</a></li>
-            <li><a href="waygo-a.html">Waygo</a></li>
+            <li><a href="waygo.html">Waygo</a></li>
             <li><a href="streetalk.html">StreeTalk: Public Installation in Palo Alto</a></li>
             <li><a href="fernweh.html">Fernweh</a></li>
           </ul>
@@ -91,7 +49,11 @@
             <li><a href="noguchi.html">Noguchi's Playscapes for SFMOMA</a></li>
             <li><a href="gtp.html">Geometric Translation Protocol</a></li>
             <li><a href="watching.html">Watching: Designing for Surveillance</a></li>
-            <li><a href="https://hosting-ivn.github.io/tiiime/" target="_blank" rel="noopener noreferrer">Tiiime: Typographic Clock<span class="visually-hidden"> (opens in new tab)</span></a></li>
+            <li>
+              <a href="https://hosting-ivn.github.io/tiiime/" target="_blank" rel="noopener noreferrer">
+                Tiiime: Typographic Clock<span class="visually-hidden"> (opens in new tab)</span>
+              </a>
+            </li>
             <li><a href="cryptography.html">Cryptography 001 Publication</a></li>
           </ul>
         </section>
@@ -102,24 +64,31 @@
             <li><a href="renders.html">Various 3D renderings / animations</a></li>
           </ul>
         </section>
-
       </nav>
 
       <aside class="div3" aria-labelledby="about-heading">
         <h1 id="about-heading">ABOUT</h1>
-        <div id="about-pretext-container" style="width: 100%; position: relative; font-size: 15px; line-height: 1.5; margin-top: 1em;">
-          <canvas id="about-canvas" style="display: block; width: 100%;"></canvas>
+        <div id="about-pretext-container">
+          <div id="about-fallback">
+            <p>Hi! I'm Ivan, a designer from San Francisco passionate about shaping a more sustainable future through thoughtful design.</p>
+            <p>Additionally, I explore how automation and algorithms influence communication and aesthetics through graphic and software design.</p>
+            <p>Previously, I have worked with Carbon, Form Energy, M-A-D and collaborated on projects involving partners such as adidas, CCM, Ford, the city of Palo Alto, and Specialized.</p>
+            <p>When I'm not designing, you can find me hanging out with my Maltese, Sophie, and exploring fashion design.</p>
+          </div>
+          <canvas id="about-canvas" hidden></canvas>
         </div>
       </aside>
 
-      <main class="div2" id="main-content" role="main" style="display: flex; flex-direction: column; height: 100%;">
-        <section aria-labelledby="info-heading" style="flex-shrink: 0;">
+      <main class="div2" id="main-content">
+        <section class="info-section" aria-labelledby="info-heading">
           <h1 id="info-heading">OVERVIEW</h1>
-
-          <p>Please leave a message below.<br />
-          <a href="mailto:contactivanchen@gmail.com">contactivanchen@gmail.com</a></p>
-
-          <p><a href="Ivan%20Chen%20-%20Resume%20-%2010.15.2025.pdf" aria-label="Download Ivan Chen's resume PDF">Resume</a></p>
+          <p>
+            Please leave a message below.<br />
+            <a href="mailto:contactivanchen@gmail.com">contactivanchen@gmail.com</a>
+          </p>
+          <p>
+            <a href="Ivan%20Chen%20-%20Resume%20-%2010.15.2025.pdf" aria-label="Download Ivan Chen's resume PDF">Resume</a>
+          </p>
         </section>
 
         <section aria-label="Selected Works Grid" class="image-grid">
@@ -127,115 +96,102 @@
             <video src="assets/carbon/carbon-intro.webm" class="grid-media" autoplay muted loop playsinline></video>
           </a>
           <a href="cve.html" class="grid-link" aria-label="Common Vulnerabilities and Exposures">
-            <video src="assets/cve/cve-logo-loops.webm" class="grid-media" autoplay muted loop playsinline></video>
+            <video src="assets/cve/cve-index-hero.webm" class="grid-media" autoplay muted loop playsinline></video>
           </a>
           <a href="form.html" class="grid-link" aria-label="Form Energy">
-            <video src="assets/form/form-overview.webm" class="grid-media" autoplay muted loop playsinline></video>
+            <video src="assets/form/form-index-hero.webm" class="grid-media" autoplay muted loop playsinline></video>
           </a>
-          <a href="streetalk.html" class="grid-link" aria-label="StreeTalk">
-            <img src="assets/streetalk/streetalk_1.gif" alt="StreeTalk" class="grid-media" />
+          <a href="takara.html" class="grid-link" aria-label="Takara Bio: New Lab Start Up Program">
+            <video src="assets/takara/takara-index-hero.webm" class="grid-media" autoplay muted loop playsinline></video>
           </a>
-          <a href="gtp.html" class="grid-link" aria-label="Geometric Translation Protocol">
-            <video src="assets/gtp/panels.webm" class="grid-media" autoplay muted loop playsinline></video>
+          <a href="waygo.html" class="grid-link" aria-label="Waygo">
+            <video src="assets/waygo/waygo-splash.webm" class="grid-media" autoplay muted loop playsinline></video>
           </a>
           <a href="renders.html" class="grid-link" aria-label="3D Renders">
-            <video src="assets/renders/zendonut.webm" class="grid-media" autoplay muted loop playsinline></video>
+            <video src="assets/renders/zendonut-index-hero.webm" class="grid-media" autoplay muted loop playsinline></video>
           </a>
         </section>
       </main>
-
     </div>
 
-    <!-- Theme Controls -->
     <div class="theme-controls">
-      <!-- Light/Dark Slider -->
       <div class="theme-slider" role="radiogroup" aria-label="Theme mode">
-        <button class="slider-button" data-theme="light" aria-label="Light mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="true" data-theme="light" aria-label="Light mode">
           <span class="material-symbols-outlined">sunny</span>
         </button>
         <div class="slider-track">
           <div class="slider-thumb"></div>
         </div>
-        <button class="slider-button" data-theme="dark" aria-label="Dark mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="false" data-theme="dark" aria-label="Dark mode">
           <span class="material-symbols-outlined">bedtime</span>
         </button>
       </div>
     </div>
 
-    <script src="js/theme-switcher.js"></script>
+    <script src="js/theme-switcher.js" defer></script>
     <script type="module">
-      import { prepareWithSegments, layoutWithLines } from 'https://esm.sh/@chenglou/pretext@0.0.5';
+      // Inline module so it works over both http:// and local file:// opens
+      const container = document.getElementById('about-pretext-container');
+      const fallback = document.getElementById('about-fallback');
+      const canvas = document.getElementById('about-canvas');
 
-      const text = `Hi! I'm Ivan, a designer from San Francisco passionate about shaping a more sustainable future through thoughtful design.
+      if (container && fallback && canvas) {
+        try {
+          const { prepareWithSegments, layoutWithLines } = await import('https://esm.sh/@chenglou/pretext@0.0.5');
 
-Additionally, I explore how automation and algorithms influence communication and aesthetics through graphic and software design.
+          const paragraphs = Array.from(fallback.querySelectorAll('p'), (p) => p.textContent.trim());
+          const computed = getComputedStyle(container);
+          const fontSize = parseFloat(computed.fontSize) || 14.5;
+          const lineHeight = Math.round(fontSize * 1.45);
+          const font = `${fontSize}px 'Work Sans', Helvetica, Arial, sans-serif`;
+          const preparedParagraphs = paragraphs.map((p) => prepareWithSegments(p, font));
 
-Previously, I have worked with Carbon, Form Energy, M-A-D and collaborated on projects involving partners such as adidas, CCM, Ford, the city of Palo Alto, and Specialized.
+          function renderPretext() {
+            const width = container.clientWidth;
+            if (width === 0) {
+              requestAnimationFrame(renderPretext);
+              return;
+            }
 
-When I'm not designing, you can find me hanging out with my Maltese, Sophie, and exploring fashion design.`;
+            const dpr = window.devicePixelRatio || 1;
+            const layouts = preparedParagraphs.map((prep) => layoutWithLines(prep, width, lineHeight));
+            const totalHeight = layouts.reduce((acc, curr) => acc + curr.height + lineHeight, 0);
 
-      const font = "15px 'Work Sans', sans-serif";
-      const lineHeight = 21;
+            fallback.hidden = true;
+            canvas.hidden = false;
+            canvas.style.width = `${width}px`;
+            canvas.style.height = `${totalHeight}px`;
+            canvas.width = width * dpr;
+            canvas.height = totalHeight * dpr;
 
-      const paragraphs = text.split('\n\n');
-      const preparedParagraphs = paragraphs.map(p => prepareWithSegments(p, font));
+            const ctx = canvas.getContext('2d');
+            ctx.scale(dpr, dpr);
+            ctx.clearRect(0, 0, width, totalHeight);
+            ctx.font = font;
+            ctx.textBaseline = 'top';
+            ctx.fillStyle = getComputedStyle(document.body).color;
 
-      function renderPretext() {
-        const container = document.getElementById('about-pretext-container');
-        const canvas = document.getElementById('about-canvas');
-        if (!container || !canvas) return;
-        const ctx = canvas.getContext('2d');
-        
-        const width = container.clientWidth;
-        if (width === 0) {
-          // Retry if container width is not yet calculated
-          requestAnimationFrame(renderPretext);
-          return;
-        }
-        
-        const dpr = window.devicePixelRatio || 1;
-        
-        let y = 0;
-        
-        const layouts = preparedParagraphs.map(prep => {
-          return layoutWithLines(prep, width, lineHeight);
-        });
-        
-        const totalHeight = layouts.reduce((acc, curr) => acc + curr.height + lineHeight, 0);
-        
-        canvas.style.width = width + 'px';
-        canvas.style.height = totalHeight + 'px';
-        canvas.width = width * dpr;
-        canvas.height = totalHeight * dpr;
-        
-        ctx.scale(dpr, dpr);
-        ctx.clearRect(0, 0, width, totalHeight);
-        ctx.font = font;
-        ctx.textBaseline = 'top';
-        
-        const isLight = document.body.classList.contains('theme-light');
-        ctx.fillStyle = isLight ? '#1a1a1a' : '#f5f5f5';
-        
-        layouts.forEach(layout => {
-          layout.lines.forEach((line, i) => {
-            ctx.fillText(line.text, 0, y + i * lineHeight);
-          });
-          y += layout.height + lineHeight;
-        });
-      }
-
-      window.addEventListener('resize', renderPretext);
-      // Wait for fonts to load
-      document.fonts.ready.then(renderPretext);
-      
-      const observer = new MutationObserver((mutations) => {
-        mutations.forEach((mutation) => {
-          if (mutation.attributeName === 'class') {
-            renderPretext();
+            let y = 0;
+            layouts.forEach((layout) => {
+              layout.lines.forEach((line, i) => {
+                ctx.fillText(line.text, 0, y + i * lineHeight);
+              });
+              y += layout.height + lineHeight;
+            });
           }
-        });
-      });
-      observer.observe(document.body, { attributes: true });
+
+          window.addEventListener('resize', renderPretext);
+          document.fonts.ready.then(renderPretext);
+
+          new MutationObserver((mutations) => {
+            if (mutations.some((m) => m.attributeName === 'class')) {
+              renderPretext();
+            }
+          }).observe(document.body, { attributes: true });
+        } catch {
+          // Keep #about-fallback visible if Pretext fails to load (e.g., offline)
+        }
+      }
     </script>
   </body>
 </html>

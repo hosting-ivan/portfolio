@@ -3,226 +3,111 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>✨</text></svg>">
+    <title>Alameda County Social Services Portal — Ivan Chen</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>✨</text></svg>" />
 
-    
-        <script language=javascript>
-          var title = new MovingTitle("   The Alameda County Social Services Agency provides resources and opportunities in a culturally responsive manner to enhance the quality of life in our community by protecting, educating, and empowering individuals and families.", 110, 50);
-          title.init();
-          function MovingTitle(writeText, interval, visibleLetters) {
-            var _instance = {};
-            var _currId = 0;
-            var _numberOfLetters = writeText.length;
-            function updateTitle() {
-              _currId += 1;
-              if (_currId > _numberOfLetters - 1) {
-                _currId = 0;
-              }
-              var startId = _currId;
-              var endId = startId + visibleLetters;
-              var finalText;
-              if (endId < _numberOfLetters - 1) {
-                finalText = writeText.substring(startId, endId);
-              } else {
-                var cappedEndId = _numberOfLetters;
-                endId = endId - cappedEndId;
-                finalText = writeText.substring(startId, cappedEndId) + writeText.substring(0, endId);
-              }
-              document.title = finalText;
-            }
-            _instance.init = function() {
-              setInterval(updateTitle, interval);
-            };
-            return _instance;
-          }
-        </script>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-
-    <!-- Material Symbols -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <link rel="stylesheet" href="css/styles.css" />
 
-    <!-- import the webpage's stylesheet -->
-    <link rel="stylesheet" href="acssa-styles-v2.css" />
-
-    <!-- import the webpage's javascript file -->
-
-    <style>
-      .jump-links {
-        display: flex;
-        flex-direction: column;
-        gap: 0.5rem;
-        margin: 1.5rem 0;
-      }
-
-      .jump-link {
-        text-decoration: underline;
-        color: inherit;
-        transition: opacity 0.2s ease;
-      }
-
-      .jump-link:hover {
-        opacity: 0.7;
-      }
-    </style>
+    <script src="js/moving-title.js" data-title="   The Alameda County Social Services Agency provides resources and opportunities in a culturally responsive manner to enhance the quality of life in our community by protecting, educating, and empowering individuals and families." defer></script>
   </head>
 
-  <body class="page-acssa">
+  <body class="page-case">
     <div class="parent">
       <div class="div1">
-        <a href="index.html">Back</a>  <br />
-        <b>ACSSA Self-Service Portal Bridge</b>
+        <a href="index.html">Back</a><br />
+        <b>Alameda County Social Services Portal</b><br />
+        User Experience<br />
         <br />
-        User Experience <br />
+        <dl class="meta">
+          <dt>Client</dt>
+          <dd>Alameda County Social Services Agency</dd>
+        </dl>
         <br />
 
-        <a href="https://hosting-ivan.github.io/acssa-portal/">Website Demo</a> <br /> <br />
-
+        <a href="https://hosting-ivan.github.io/acssa-portal/" target="_blank" rel="noopener noreferrer">Website Demo</a><br />
+        <br />
         <h3>The Brief</h3>
-        <p>
-         This project connects ACSSA's printed outreach materials with its online self-service portal. The goal is to help residents quickly understand what support is available and take the next step, whether that's checking eligibility, applying for help, or finding local services.
-        </p>
-        <br>
-        <p>
-       Many people who need help aren't sure where to start. They often feel overwhelmed by government terms or think applying will take too long. The printed outreach material was redesigned to match ACSSA's voice and brand, making that first step easier. It gives a clear overview of what ACSSA offers and points directly to the online portal through a QR code and short link.
-      <br><br>
-      The project moves ACSSA from general awareness to guided action. It makes applying for help feel possible and approachable. By aligning the printed and digital experience, the design builds familiarity, trust, and measurable results from first glance to final outcome.
-      </p>
+
+        <p>This project links ACSSA's printed outreach to its online self-service portal, so residents can see what help exists and take the next step: check eligibility, apply, or find local services.</p>
+        <p>Many people who need help don't know where to start, or assume applying will take too long. The redesigned print piece speaks in ACSSA's voice and points straight to the portal by QR code and short link. With print and screen matching, the first step feels familiar and possible.</p>
 
         <div class="jump-links">
           <a href="#the-problem" class="jump-link">» The Problem</a>
           <a href="#the-solution" class="jump-link">» The Solution</a>
         </div>
-         
-
-
-
-
-
       </div>
+
       <div class="div2">
-        <!-- Four-Image Collage Layout -->
-        <div class="collage-grid">
-          <!-- Primary Image: 00 (Left, full height) -->
-          <div class="primary-image">
-            <img src="assets/acssa/00.jpg" alt="Primary image">
-          </div>
-
-          <!-- Top-Right: 01 -->
-          <div class="top-right-image">
-            <img src="assets/acssa/01.jpg" alt="Image 01">
-          </div>
-
-          <!-- Bottom-Right Section: 02 and 03 -->
-          <div class="bottom-right-section">
-            <!-- Bottom-Left: 02 -->
-            <div class="bottom-left-image">
-              <img src="assets/acssa/02.jpg" alt="Image 02">
-            </div>
-
-            <!-- Bottom-Right: 03 -->
-            <div class="bottom-right-image">
-              <img src="assets/acssa/03.jpg" alt="Image 03">
-            </div>
-          </div>
-        </div>
-
         <div class="image-grid">
-          <!-- Row 1: Full -->
-          <div class="media-box full">
-            <img src="assets/acssa/4.png" alt="">
+          <div class="jrow">
+            <img class="image2 jr" src="assets/acssa/00.webp" width="2285" height="1670" style="--r:1.3683;aspect-ratio:2285/1670" alt="Two people in Alameda County Social Services Agency shirts holding aid boxes" loading="lazy" decoding="async" />
+            <img class="image2 jr" src="assets/acssa/01.webp" width="1980" height="1320" style="--r:1.5000;aspect-ratio:1980/1320" alt="Five volunteers with bins of donated clothes" loading="lazy" decoding="async" />
           </div>
-        </div>
-
-        <div class="image-grid">
-          <!-- Row 2: Full -->
-          <div class="media-box full">
-            <img src="assets/acssa/1.png" alt="">
+          <figure class="half">
+            <img class="image2 half" src="assets/acssa/02.webp" width="2534" height="1690" style="aspect-ratio:2534/1690" alt="Two adults and a toddler sitting together on a living room floor" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="half">
+            <img class="image2 half" src="assets/acssa/03.webp" width="1876" height="1250" style="aspect-ratio:1876/1250" alt="A person with a notebook listening to an older person on a sofa" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="full">
+            <img class="image2 full" src="assets/acssa/4.webp" width="2560" height="1440" style="aspect-ratio:2560/1440" alt="Getting help with ACSSA: the user journey in seven steps, from Discover to Receive and Share" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="full">
+            <img class="image2 full" src="assets/acssa/1.webp" width="2560" height="1440" style="aspect-ratio:2560/1440" alt="ACSSA is here to help: infographic of who they are, their services and FY23–24 achievements" loading="lazy" decoding="async" />
+          </figure>
+          <div class="jrow">
+            <img class="image2 jr" src="assets/acssa/2-1.webp" width="1440" height="2560" style="--r:0.5625;aspect-ratio:1440/2560" alt="A person working on a laptop" loading="lazy" decoding="async" />
+            <video class="video2 jr" src="assets/acssa/2-2.webm" width="1920" height="1080" style="--r:1.7778;aspect-ratio:1920/1080" muted loop playsinline preload="metadata" data-auto></video>
           </div>
-
-          <!-- Row 3: left tall, right wide -->
-          <div class="media-box tall">
-            <img src="assets/acssa/2-1.jpg" alt="">
+          <div class="jrow">
+            <video class="video2 jr" src="assets/acssa/3-1.webm" width="1920" height="1080" style="--r:1.7778;aspect-ratio:1920/1080" muted loop playsinline preload="metadata" data-auto></video>
+            <img class="image2 jr" src="assets/acssa/3-2.webp" width="1707" height="2560" style="--r:0.6668;aspect-ratio:1707/2560" alt="An older person using a phone beside a plant" loading="lazy" decoding="async" />
           </div>
-          <div class="media-box wide video-contain">
-            <video autoplay loop muted playsinline>
-              <source src="assets/acssa/2-2.webm" type="video/webm">
-            </video>
+          <div class="full case-text">
+            <h3>Redesigning ACSSA's Virtual Kiosk</h3>
+            <h4 id="the-problem">The Problem</h4>
+            <p>The current Virtual Kiosk has fundamental usability issues. Every section is completely collapsed with no preview of what's inside. Users click blindly through accordions to discover content. There's no visual hierarchy, no grouping of related functions, and no indication of which sections are relevant to their situation. The interface is organized around program names (CalFresh, CalWORKs, Medi-Cal), requiring residents to already understand government terminology. It assumes desktop access and puts the cognitive burden entirely on users to decode the system.</p>
           </div>
-
-          <!-- Row 4: left wide, right tall -->
-          <div class="media-box wide">
-            <video autoplay loop muted playsinline>
-              <source src="assets/acssa/3-1.webm" type="video/webm">
-            </video>
+          <figure class="full">
+            <img class="image2 full" src="assets/acssa/comparison.webp" width="2560" height="1440" style="aspect-ratio:2560/1440" alt="The current self-service portal beside the proposed redesign, on desktop and mobile" loading="lazy" decoding="async" />
+          </figure>
+          <div class="full case-text">
+            <h4 id="the-solution">The Solution</h4>
+            <p>This redesign replaces program codes with life events navigation ("Lost My Job," "Need Food"), removes the guesswork from collapsed accordions, and surfaces common tasks immediately. The mobile-first design uses full-width buttons and vertical layouts built for one-handed phone use. Process transparency shows the complete three-step journey (Answer Questions → Upload Documents → Track Progress) upfront. Quick Actions put frequent tasks like document upload and application tracking front and center. Contextual design rationale cards provide stakeholders with evidence-based reasoning behind each decision without cluttering the interface. The result shifts ACSSA's digital presence from mystery boxes and bureaucratic navigation to clear, human-centered guidance that meets residents where they are.</p>
           </div>
-          <div class="media-box tall">
-            <img src="assets/acssa/3-2.jpg" alt="">
-          </div>
-        </div>
-
-        <div style="margin-top: 2rem;">
-          <h3>Redesigning ACSSA's Virtual Kiosk</h3>
-          <h4 id="the-problem">The Problem</h4>
-          <p style="margin-bottom: 3rem;">
-            The current Virtual Kiosk has fundamental usability issues. Every section is completely collapsed with no preview of what's inside. Users click blindly through accordions to discover content. There's no visual hierarchy, no grouping of related functions, and no indication of which sections are relevant to their situation. The interface is organized around program names (CalFresh, CalWORKs, Medi-Cal), requiring residents to already understand government terminology. It assumes desktop access and puts the cognitive burden entirely on users to decode the system.
-          </p>
-        </div>
-
-        <!-- Comparison Section -->
-        <div class="image-grid">
-          <div class="media-box full">
-            <img src="assets/acssa/comparison.png" alt="Virtual Kiosk comparison">
-          </div>
-        </div>
-
-        <div style="margin-top: 2rem;">
-          <h4 id="the-solution">The Solution</h4>
-          <p>
-            This redesign replaces program codes with life events navigation ("Lost My Job," "Need Food"), removes the guesswork from collapsed accordions, and surfaces common tasks immediately. The mobile-first design uses full-width buttons and vertical layouts built for one-handed phone use. Process transparency shows the complete three-step journey (Answer Questions → Upload Documents → Track Progress) upfront. Quick Actions put frequent tasks like document upload and application tracking front and center. Contextual design rationale cards provide stakeholders with evidence-based reasoning behind each decision without cluttering the interface. The result shifts ACSSA's digital presence from mystery boxes and bureaucratic navigation to clear, human-centered guidance that meets residents where they are.
-          </p>
-        </div>
-
-        <!-- Wireframes Section -->
-        <div class="image-grid" style="margin-top: 3rem;">
-          <!-- Mobile Wireframe -->
-          <div class="media-box full">
-            <img src="assets/acssa/wireframe-mobile.png" alt="Mobile wireframe">
-          </div>
-
-          <!-- Desktop Wireframe -->
-          <div class="media-box full">
-            <img src="assets/acssa/wireframes-desktop.png" alt="Desktop wireframe">
-          </div>
-
-          <!-- Desktop Wireframe 2 -->
-          <div class="media-box full">
-            <img src="assets/acssa/wireframes-desktop2.png" alt="Desktop wireframe 2">
-          </div>
+          <figure class="full">
+            <img class="image2 full" src="assets/acssa/wireframe-mobile.webp" width="2560" height="1440" style="aspect-ratio:2560/1440" alt="Mobile wireframe with notes on each section" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="full">
+            <img class="image2 full" src="assets/acssa/wireframes-desktop.webp" width="2560" height="1440" style="aspect-ratio:2560/1440" alt="Desktop wireframe with notes: header, hero section and quick actions" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="full">
+            <img class="image2 full" src="assets/acssa/wireframes-desktop2.webp" width="2560" height="1440" style="aspect-ratio:2560/1440" alt="Desktop wireframe with notes: life events, application process, impact and footer" loading="lazy" decoding="async" />
+          </figure>
         </div>
       </div>
     </div>
 
-    <!-- Theme Controls -->
     <div class="theme-controls">
-      <!-- Light/Dark Slider -->
       <div class="theme-slider" role="radiogroup" aria-label="Theme mode">
-        <button class="slider-button" data-theme="light" aria-label="Light mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="true" data-theme="light" aria-label="Light mode">
           <span class="material-symbols-outlined">sunny</span>
         </button>
         <div class="slider-track">
           <div class="slider-thumb"></div>
         </div>
-        <button class="slider-button" data-theme="dark" aria-label="Dark mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="false" data-theme="dark" aria-label="Dark mode">
           <span class="material-symbols-outlined">bedtime</span>
         </button>
       </div>
     </div>
 
-    <script src="js/theme-switcher.js"></script>
-    <script src="js/lightbox.js"></script>
+    <script src="js/theme-switcher.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
+    <script src="js/case-page.js" defer></script>
   </body>
 </html>

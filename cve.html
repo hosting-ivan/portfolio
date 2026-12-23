@@ -3,176 +3,89 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>👾</text></svg>">
+    <title>Common Vulnerabilities and Exposures — Ivan Chen</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>👾</text></svg>" />
 
-    <!--title in bar of the browser-->
-        <script language=javascript>
-          var title = new MovingTitle("   The Common Vulnerabilities and Exposures (CVE) system provides standardized identifiers for publicly known cybersecurity vulnerabilities. Maintained by the CVE Program and adopted globally by security vendors, researchers, and institutions, it serves as a core reference point for threat intelligence, vulnerability management, and coordinated disclosure.", 110, 50);
-          title.init();
-          function MovingTitle(writeText, interval, visibleLetters) {
-            var _instance = {};
-            var _currId = 0;
-            var _numberOfLetters = writeText.length;
-            function updateTitle() {
-              _currId += 1;
-              if (_currId > _numberOfLetters - 1) {
-                _currId = 0;
-              }
-              var startId = _currId;
-              var endId = startId + visibleLetters;
-              var finalText;
-              if (endId < _numberOfLetters - 1) {
-                finalText = writeText.substring(startId, endId);
-              } else {
-                var cappedEndId = _numberOfLetters;
-                endId = endId - cappedEndId;
-                finalText = writeText.substring(startId, cappedEndId) + writeText.substring(0, endId);
-              }
-              document.title = finalText;
-            }
-            _instance.init = function() {
-              setInterval(updateTitle, interval);
-            };
-            return _instance;
-          }
-        </script>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <!-- Material Symbols -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-    <!-- import the webpage's stylesheet -->
     <link rel="stylesheet" href="css/styles.css" />
 
-    <!-- import the webpage's javascript file -->
+    <script src="js/moving-title.js" data-title="   Common Vulnerabilities and Exposures. Every vulnerability, on the record." defer></script>
   </head>
 
-  <body>
+  <body class="page-case">
     <div class="parent">
       <div class="div1">
-        <a href="index.html">Back</a>  <br />
-        <b>Common Vulnerabilities and Exposures</b>
+        <a href="index.html">Back</a><br />
+        <b>Common Vulnerabilities and Exposures</b><br />
+        Brand<br />
         <br />
-        Brand <br />
+        <dl class="meta">
+          <dt>Client</dt>
+          <dd>CVE Program</dd>
+          <dt>Year</dt>
+          <dd>2026</dd>
+          <dt>Scope</dt>
+          <dd>Identity, data, motion, events</dd>
+        </dl>
         <br />
 
-        <p>
-          The Common Vulnerabilities and Exposures (CVE) system provides standardized identifiers for publicly known cybersecurity vulnerabilities. Maintained by the CVE Program and adopted globally by security vendors, researchers, and institutions, it serves as a core reference point for threat intelligence, vulnerability management, and coordinated disclosure.
-<br><br>
-          The brand has been redefined to reflect the growing complexity and global nature of cybersecurity threats. As vulnerabilities become more numerous and impactful, the identity of CVE is evolving to support greater clarity, consistency, and international usability.
-<br><br>
-        Design decisions reflect the role of CVE as critical digital infrastructure. The system uses modular layouts, clear and accessible typography, and machine-readable formatting to improve legibility and integration across platforms. Gradients generated from city coordinates highlight the globally distributed and collaborative nature of the cybersecurity community. A restrained visual language maintains focus on clarity, utility, and long-term trust.
-<br><br>
-          The updated identity supports CVE’s role as a global utility. It helps turn raw vulnerability data into clear signals that enable faster response, stronger coordination, and broader understanding across public and private sectors.        </p>
+        <p>Every vulnerability, on the record.</p>
       </div>
+
       <div class="div2">
         <div class="image-grid">
-            <video
-                class="full-image"
-                src="assets/cve/cve-reel.webm"
-                autoplay
-                muted
-                loop playsinline
-              >
-            </video>
-            <video
-                class="video2"
-                src="assets/cve/cve-logo-loops.webm"
-                autoplay
-                muted
-                loop playsinline
-              >
-            </video>
-            <video
-                class="video2"
-                src="assets/cve/cve-location-loop.webm"
-                autoplay
-                muted
-                loop playsinline
-              >
-              </video>
-            <img
-              class="image"
-              src="assets/cve/cve-building.png"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/cve/cve-indoors.png"
-              alt="Your Image Description"
-            />
-            <video
-                class="video2"
-                src="assets/cve/cve-webflow.webm"
-                autoplay
-                muted
-                loop playsinline
-              >
-            </video>
-            <video
-                class="video2"
-                src="assets/cve/cve_social.webm"
-                autoplay
-                muted
-                loop playsinline
-              >
-            </video>
-
-            <img
-              class="image"
-              src="assets/cve/cve-trends-outside.png"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/cve/cve-trends-outside-2.png"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/cve/cve-event-booth.png"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/cve/cve-trends-presentation.png"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/cve/cve-vector-shirt.png"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/cve/cve-vector-bag.png"
-              alt="Your Image Description"
-            />
-
+          <video class="video2 full" src="assets/cve/case/cve-brand-intro.webm" poster="assets/cve/case/cve-brand-intro.jpg" width="1600" height="900" style="aspect-ratio:1600/900" muted loop playsinline preload="none" data-auto aria-label="CVE brand intro"></video>
+          <video class="video2 half" src="assets/cve/case/cut-mark.webm" poster="assets/cve/case/cut-mark.jpg" width="1100" height="618" style="aspect-ratio:1100/618" muted loop playsinline preload="none" data-auto aria-label="The mark: eight panes, one for each of the CVE Program’s original eight Roots, round one axis; one ink building up; the turning door"></video>
+          <video class="video2 half" src="assets/cve/case/cut-wordmark.webm" poster="assets/cve/case/cut-wordmark.jpg" width="1100" height="618" style="aspect-ratio:1100/618" muted loop playsinline preload="none" data-auto aria-label="The wordmark: its 1:2 cuts, the slot in the V"></video>
+          <video class="video2 full" src="assets/cve/case/device-laptop.webm" poster="assets/cve/case/device-laptop.jpg" width="1600" height="900" style="aspect-ratio:1600/900" muted loop playsinline preload="none" data-auto aria-label="cve.org on a laptop: down the whole home page and back up, a search for CVE-2025-46580, its record opening section by section"></video>
+          <video class="video2 half" src="assets/cve/case/device-phone-record.webm" poster="assets/cve/case/device-phone-record.jpg" width="1100" height="1376" style="aspect-ratio:1100/1376" muted loop playsinline preload="none" data-auto aria-label="A CVE Record on a phone"></video>
+          <video class="video2 half" src="assets/cve/case/device-phone-feed.webm" poster="assets/cve/case/device-phone-feed.jpg" width="1100" height="1376" style="aspect-ratio:1100/1376" muted loop playsinline preload="none" data-auto aria-label="The CVE Program feed: speakers at a webinar, a CNA Workshop and VulnCon.2027, the programme, the workshop, an infographic, a new podcast episode"></video>
+          <video class="video2 full" src="assets/cve/case/14-stage-deck.webm" poster="assets/cve/case/14-stage-deck.jpg" width="1600" height="1066" style="aspect-ratio:1600/1066" muted loop playsinline preload="none" data-auto aria-label="On stage: the second talk, Who writes the List, with real CVE List figures"></video>
+          <video class="video2 full" src="assets/cve/case/threat-icons.webm" poster="assets/cve/case/threat-icons.jpg" width="1600" height="900" style="aspect-ratio:1600/900" muted loop playsinline preload="none" data-auto aria-label="The eight threat icons, each drawing itself in its record’s severity colour, at its record’s pace"></video>
+          <video class="video2 full" src="assets/cve/case/e01-wall.webm" poster="assets/cve/case/e01-wall.jpg" width="1600" height="900" style="aspect-ratio:1600/900" muted loop playsinline preload="none" data-auto aria-label="VulnCon 2027, London: the glass lockup opens over the Liquidities, then VulnCon.2027 swaps in"></video>
+          <video class="video2 full" src="assets/cve/case/vulncon-years.webm" poster="assets/cve/case/vulncon-years.jpg" width="1600" height="694" style="aspect-ratio:1600/694" muted loop playsinline preload="none" data-auto aria-label="VulnCon, a new logo every year: Mexico City 2024, Tokyo 2025, Shanghai 2026, London 2027"></video>
+          <video class="video2 full" src="assets/cve/case/12-keynote-hold.webm" poster="assets/cve/case/12-keynote-hold.jpg" width="1600" height="1066" style="aspect-ratio:1600/1066" muted loop playsinline preload="none" data-auto aria-label="Keynote hold: the info swaps in place, then the slash cuts to VulnCon.2027"></video>
+          <video class="video2 full" src="assets/cve/case/01-piccadilly.webm" poster="assets/cve/case/01-piccadilly.jpg" width="1600" height="1066" style="aspect-ratio:1600/1066" muted loop playsinline preload="none" data-auto aria-label="VulnCon 2027 on the Piccadilly screen, London"></video>
+          <video class="video2 full" src="assets/cve/case/13-grid-wall.webm" poster="assets/cve/case/13-grid-wall.jpg" width="1600" height="1066" style="aspect-ratio:1600/1066" muted loop playsinline preload="none" data-auto aria-label="Grid wall, Shanghai"></video>
+          <video class="video2 full" src="assets/cve/case/takanawa-video-wall.webm" poster="assets/cve/case/takanawa-video-wall.jpg" width="1600" height="1066" style="aspect-ratio:1600/1066" muted loop playsinline preload="none" data-auto aria-label="Takanawa video wall, Tokyo"></video>
+          <img class="image2 full" src="assets/cve/case/tokyo-wall-flyposting-cve-1600.jpg" srcset="assets/cve/case/tokyo-wall-flyposting-cve-800.jpg 800w, assets/cve/case/tokyo-wall-flyposting-cve-1600.jpg 1600w" sizes="(max-width: 904px) 100vw, 70vw" width="3760" height="2507" style="aspect-ratio:3760/2507" alt="Flyposting, Tokyo" loading="lazy" decoding="async" />
+          <video class="video2 full" src="assets/cve/case/forum-03-reflections-live.webm" poster="assets/cve/case/forum-03-reflections-live.jpg" width="1600" height="1066" style="aspect-ratio:1600/1066" muted loop playsinline preload="none" data-auto aria-label="CVE Reflections, recorded live"></video>
+          <div class="jrow">
+            <video class="video2 jr" src="assets/cve/case/p09.webm" poster="assets/cve/case/p09.jpg" width="1300" height="732" style="--r:1.7760;aspect-ratio:1300/732" muted loop playsinline preload="none" data-auto aria-label="CVE Reflections, recorded live at VulnCon.2027: the episode thumbnail"></video>
+            <video class="video2 jr" src="assets/cve/case/device-phone-podcast.webm" poster="assets/cve/case/device-phone-podcast.jpg" width="1300" height="1300" style="--r:1.0000;aspect-ratio:1300/1300" muted loop playsinline preload="none" data-auto aria-label="CVE Reflections playing on a phone"></video>
+          </div>
+          <img class="image2 full" src="assets/cve/case/tees-15-walking-group-tee-fronts-sunlight-darn-1600.jpg" srcset="assets/cve/case/tees-15-walking-group-tee-fronts-sunlight-darn-800.jpg 800w, assets/cve/case/tees-15-walking-group-tee-fronts-sunlight-darn-1600.jpg 1600w" sizes="(max-width: 904px) 100vw, 70vw" width="3050" height="2033" style="aspect-ratio:3050/2033" alt="Event tees, darned" loading="lazy" decoding="async" />
+          <img class="image2 half" src="assets/cve/case/id-badge-white-logo-cve-1100.jpg" srcset="assets/cve/case/id-badge-white-logo-cve-550.jpg 550w, assets/cve/case/id-badge-white-logo-cve-1100.jpg 1100w" sizes="(max-width: 599px) 100vw, (max-width: 904px) 50vw, 35vw" width="1920" height="2560" style="aspect-ratio:1920/2560" alt="ID badge" loading="lazy" decoding="async" />
+          <img class="image2 half" src="assets/cve/case/darn-tote-street-1100.jpg" srcset="assets/cve/case/darn-tote-street-550.jpg 550w, assets/cve/case/darn-tote-street-1100.jpg 1100w" sizes="(max-width: 599px) 100vw, (max-width: 904px) 50vw, 35vw" width="1920" height="2560" style="aspect-ratio:1920/2560" alt="Tote, darned" loading="lazy" decoding="async" />
+          <img class="image2 half" src="assets/cve/case/darn-macro-sqli-black-1100.jpg" srcset="assets/cve/case/darn-macro-sqli-black-550.jpg 550w, assets/cve/case/darn-macro-sqli-black-1100.jpg 1100w" sizes="(max-width: 599px) 100vw, (max-width: 904px) 50vw, 35vw" width="2000" height="1500" style="aspect-ratio:2000/1500" alt="The SQL injection patch on a black tee, up close" loading="lazy" decoding="async" />
+          <img class="image2 half" src="assets/cve/case/darn-tote-macro-1100.jpg" srcset="assets/cve/case/darn-tote-macro-550.jpg 550w, assets/cve/case/darn-tote-macro-1100.jpg 1100w" sizes="(max-width: 599px) 100vw, (max-width: 904px) 50vw, 35vw" width="2000" height="1500" style="aspect-ratio:2000/1500" alt="The tote’s darn, up close" loading="lazy" decoding="async" />
+          <div class="jrow">
+            <img class="image2 jr" src="assets/cve/case/badge-a-blank-on-black-cve-4x3-1300.jpg" srcset="assets/cve/case/badge-a-blank-on-black-cve-4x3-650.jpg 650w, assets/cve/case/badge-a-blank-on-black-cve-4x3-1300.jpg 1300w" sizes="(max-width: 599px) 100vw, 45vw" width="3360" height="2520" style="--r:1.3333;aspect-ratio:3360/2520" alt="The name tag, up close" loading="lazy" decoding="async" />
+            <img class="image2 jr" src="assets/cve/case/tees-03-crew-tee-back-dark-hall-darn-1300.jpg" srcset="assets/cve/case/tees-03-crew-tee-back-dark-hall-darn-650.jpg 650w, assets/cve/case/tees-03-crew-tee-back-dark-hall-darn-1300.jpg 1300w" sizes="(max-width: 599px) 100vw, 45vw" width="5849" height="3892" style="--r:1.5028;aspect-ratio:5849/3892" alt="Crew tee, darned, in the talk hall" loading="lazy" decoding="async" />
+          </div>
         </div>
       </div>
-      <!-- Add more images as needed -->
     </div>
-    <!-- Theme Controls -->
+
     <div class="theme-controls">
-      <!-- Light/Dark Slider -->
       <div class="theme-slider" role="radiogroup" aria-label="Theme mode">
-        <button class="slider-button" data-theme="light" aria-label="Light mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="true" data-theme="light" aria-label="Light mode">
           <span class="material-symbols-outlined">sunny</span>
         </button>
         <div class="slider-track">
           <div class="slider-thumb"></div>
         </div>
-        <button class="slider-button" data-theme="dark" aria-label="Dark mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="false" data-theme="dark" aria-label="Dark mode">
           <span class="material-symbols-outlined">bedtime</span>
         </button>
       </div>
     </div>
 
-    <script src="js/theme-switcher.js"></script>
-    <script src="js/lightbox.js"></script>
+    <script src="js/theme-switcher.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
+    <script src="js/case-page.js" defer></script>
   </body>
 </html>

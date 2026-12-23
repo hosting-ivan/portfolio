@@ -3,165 +3,87 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>🖨️</text></svg>">
+    <title>StreeTalk — Ivan Chen</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>🏙️</text></svg>" />
 
-    <!--title in bar of the browser-->
-        <script language=javascript>
-          var title = new MovingTitle(" A Palo Alto street corner is re-staged as a space for creative placemaking for residents, visitors, commuters, and students passing by.", 110, 50);
-          title.init();
-          function MovingTitle(writeText, interval, visibleLetters) {
-            var _instance = {};
-            var _currId = 0;
-            var _numberOfLetters = writeText.length;
-            function updateTitle() {
-              _currId += 1;
-              if (_currId > _numberOfLetters - 1) {
-                _currId = 0;
-              }
-              var startId = _currId;
-              var endId = startId + visibleLetters;
-              var finalText;
-              if (endId < _numberOfLetters - 1) {
-                finalText = writeText.substring(startId, endId);
-              } else {
-                var cappedEndId = _numberOfLetters;
-                endId = endId - cappedEndId;
-                finalText = writeText.substring(startId, cappedEndId) + writeText.substring(0, endId);
-              }
-              document.title = finalText;
-            }
-            _instance.init = function() {
-              setInterval(updateTitle, interval);
-            };
-            return _instance;
-          }
-        </script>
-    		<link
-    			rel="icon"
-    			href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>🏙️</text></svg>"
-    		/>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <!-- Material Symbols -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-    <!-- import the webpage's stylesheet -->
     <link rel="stylesheet" href="css/styles.css" />
 
-    <!-- import the webpage's javascript file -->
+    <script src="js/moving-title.js" data-title=" A Palo Alto street corner is re-staged as a space for creative placemaking for residents, visitors, commuters, and students passing by." defer></script>
   </head>
 
-  <body>
+  <body class="page-case">
     <div class="parent">
       <div class="div1">
-        <a href="index.html">Back</a>  <br />
-        <b>StreetTalk</b>
-
+        <a href="index.html">Back</a><br />
+        <b>StreeTalk</b><br />
+        Public Installation<br />
         <br />
-        Public Installation
-         <br />
- <br />
- <a href="http://m-a-d.com/portfolio/streetalk/">A Project by M-A-D</a>
-  <br />
-  <a href="https://vimeo.com/229917390">Documentation</a>
+        <dl class="meta">
+          <dt>Client</dt>
+          <dd>M-A-D</dd>
+        </dl>
         <br />
- <br />
-        <p>
-          A Palo Alto street corner is re-staged as a space for creative placemaking for residents, visitors, commuters, and students passing by. Framed by a basic set of rules, they are invited to address the simple prompt, what is your dream city? The ensuing responses become a conversation rooted in the intersection of thoughts, ideas, concerns and suggestions. The street corner turns into a lively universal agora. The final piece stands as an information tree and an unpredictable collective artwork in its own right.
 
- </br></br>StreeTALK won an <a href="https://www.americansforthearts.org/by-program/networks-and-councils/public-art-network/public-art-year-in-review-database/streetalk">Americans for the Arts National Recognition</a> award as part of the Public Art Network Year in Review, the only national program that specifically recognizes the most compelling public art of 2017.</br>
+        <a href="http://m-a-d.com/portfolio/streetalk/" target="_blank" rel="noopener noreferrer">A Project by M-A-D</a><br />
+        <a href="https://vimeo.com/229917390" target="_blank" rel="noopener noreferrer">Documentation</a><br />
+        <br />
 
-        </p>
+        <p>A Palo Alto street corner is re-staged as a space for creative placemaking for residents, visitors, commuters, and students passing by. Framed by a basic set of rules, they are invited to address the simple prompt, what is your dream city? The ensuing responses become a conversation rooted in the intersection of thoughts, ideas, concerns and suggestions. The street corner turns into a lively universal agora. The final piece stands as an information tree and an unpredictable collective artwork in its own right.</p>
+        <p>StreeTALK won an <a href="https://www.americansforthearts.org/by-program/networks-and-councils/public-art-network/public-art-year-in-review-database/streetalk" target="_blank" rel="noopener noreferrer">Americans for the Arts National Recognition</a> award as part of the Public Art Network Year in Review, the only national program that specifically recognizes the most compelling public art of 2017.</p>
       </div>
+
       <div class="div2">
         <div class="image-grid">
-
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_1.gif"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_2.jpg"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_3.jpg"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_4.jpg"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_5.jpg"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_6.jpg"
-              alt="Your Image Description"
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_7.jpg"
-              alt=""
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_8.jpg"
-              alt=""
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_9.jpg"
-              alt=""
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_10.jpg"
-              alt=""
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_11.jpg"
-              alt=""
-            />
-            <img
-              class="image"
-              src="assets/streetalk/streetalk_12.jpg"
-              alt=""
-            />
-
-
+          <div class="jrow">
+            <video class="video2 jr" src="assets/streetalk/streetalk_1.webm" width="900" height="467" style="--r:1.9272;aspect-ratio:900/467" muted loop playsinline preload="metadata" data-auto aria-label="People writing at a table in front of the StreeTALK wall: What is your dream city?"></video>
+            <img class="image2 jr" src="assets/streetalk/streetalk_2.webp" width="2560" height="1735" style="--r:1.4755;aspect-ratio:2560/1735" alt="The wall covered in colorful stickers and drawings around the central hexagon" loading="lazy" decoding="async" />
+          </div>
+          <div class="jrow">
+            <img class="image2 jr" src="assets/streetalk/streetalk_3.webp" width="1081" height="809" style="--r:1.3362;aspect-ratio:1081/809" alt="Diagram of six themes branching from the prompt: Play, Regulate, Move, Exchange, Beautify, Build" loading="lazy" decoding="async" />
+            <img class="image2 jr" src="assets/streetalk/streetalk_4.webp" width="1091" height="723" style="--r:1.5090;aspect-ratio:1091/723" alt="Process diagram: context, design, engagement and discoveries" loading="lazy" decoding="async" />
+          </div>
+          <div class="jrow">
+            <img class="image2 jr" src="assets/streetalk/streetalk_5.webp" width="2560" height="1542" style="--r:1.6602;aspect-ratio:2560/1542" alt="A person at the wall explaining the project to a group" loading="lazy" decoding="async" />
+            <img class="image2 jr" src="assets/streetalk/streetalk_6.webp" width="1080" height="842" style="--r:1.2827;aspect-ratio:1080/842" alt="A crowd at the wall while one person writes on a sticker at a table" loading="lazy" decoding="async" />
+          </div>
+          <div class="jrow">
+            <img class="image2 jr" src="assets/streetalk/streetalk_7.webp" width="2560" height="1474" style="--r:1.7368;aspect-ratio:2560/1474" alt="Stickers spreading outward from the central prompt" loading="lazy" decoding="async" />
+            <img class="image2 jr" src="assets/streetalk/streetalk_8.webp" width="2560" height="1707" style="--r:1.4997;aspect-ratio:2560/1707" alt="The central prompt up close, ringed by handwritten answers" loading="lazy" decoding="async" />
+          </div>
+          <figure class="half">
+            <img class="image2 half" src="assets/streetalk/streetalk_9.webp" width="2560" height="1706" style="aspect-ratio:2560/1706" alt="Handwritten stickers, including Affordable housing for all" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="half">
+            <img class="image2 half" src="assets/streetalk/streetalk_10.webp" width="2560" height="1738" style="aspect-ratio:2560/1738" alt="A chain of orange stickers with handwritten ideas" loading="lazy" decoding="async" />
+          </figure>
+          <div class="jrow">
+            <img class="image2 jr" src="assets/streetalk/streetalk_11.webp" width="2393" height="2560" style="--r:0.9348;aspect-ratio:2393/2560" alt="A pink figure sticker reading More Love" loading="lazy" decoding="async" />
+            <img class="image2 jr" src="assets/streetalk/streetalk_12.webp" width="900" height="530" style="--r:1.6981;aspect-ratio:900/530" alt="A green sticker reading Be fearless! Take chances + evolve! Cities need to be bold!" loading="lazy" decoding="async" />
+          </div>
         </div>
       </div>
-      <!-- Add more images as needed -->
     </div>
-    <!-- Theme Controls -->
+
     <div class="theme-controls">
-      <!-- Light/Dark Slider -->
       <div class="theme-slider" role="radiogroup" aria-label="Theme mode">
-        <button class="slider-button" data-theme="light" aria-label="Light mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="true" data-theme="light" aria-label="Light mode">
           <span class="material-symbols-outlined">sunny</span>
         </button>
         <div class="slider-track">
           <div class="slider-thumb"></div>
         </div>
-        <button class="slider-button" data-theme="dark" aria-label="Dark mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="false" data-theme="dark" aria-label="Dark mode">
           <span class="material-symbols-outlined">bedtime</span>
         </button>
       </div>
     </div>
 
-    <script src="js/theme-switcher.js"></script>
-    <script src="js/lightbox.js"></script>
+    <script src="js/theme-switcher.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
+    <script src="js/case-page.js" defer></script>
   </body>
 </html>

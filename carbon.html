@@ -3,185 +3,94 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>🖨️</text></svg>">
+    <title>Carbon Inc. — Ivan Chen</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>🖨️</text></svg>" />
 
-    <!--title in bar of the browser-->
-        <script language=javascript>
-          var title = new MovingTitle("   Carbon® is a 3D printing technology company based in Redwood City, CA.", 110, 50);
-          title.init();
-          function MovingTitle(writeText, interval, visibleLetters) {
-            var _instance = {};
-            var _currId = 0;
-            var _numberOfLetters = writeText.length;
-            function updateTitle() {
-              _currId += 1;
-              if (_currId > _numberOfLetters - 1) {
-                _currId = 0;
-              }
-              var startId = _currId;
-              var endId = startId + visibleLetters;
-              var finalText;
-              if (endId < _numberOfLetters - 1) {
-                finalText = writeText.substring(startId, endId);
-              } else {
-                var cappedEndId = _numberOfLetters;
-                endId = endId - cappedEndId;
-                finalText = writeText.substring(startId, cappedEndId) + writeText.substring(0, endId);
-              }
-              document.title = finalText;
-            }
-            _instance.init = function() {
-              setInterval(updateTitle, interval);
-            };
-            return _instance;
-          }
-        </script>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <!-- Material Symbols -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-    <!-- import the webpage's stylesheet -->
     <link rel="stylesheet" href="css/styles.css" />
 
-    <!-- import the webpage's javascript file -->
+    <script src="js/moving-title.js" data-title="   Carbon® is a 3D printing technology company based in Redwood City, CA." defer></script>
   </head>
 
-  <body>
+  <body class="page-case">
     <div class="parent">
       <div class="div1">
-        <a href="index.html">Back</a>  <br />
-        <b>Carbon Inc.</b>
+        <a href="index.html">Back</a><br />
+        <b>Carbon Inc.</b><br />
+        Brand<br />
         <br />
-        Brand <br />
+        <dl class="meta">
+          <dt>Client</dt>
+          <dd>Carbon Inc.</dd>
+        </dl>
         <br />
 
-        <p>
-          Carbon® is a 3D printing technology company helping businesses to develop better products and bring them to market in less time. Carbon is a venture-backed company headquartered in Redwood City, CA. </br></br>
-      At Carbon, I played a pivotal role in the brand relaunch, driving the development of a refreshed visual identity and providing artistic direction for multiple marketing campaigns. I designed engaging promotional materials, developed a cohesive packaging system, and collaborated with partner brands to create seamless co-branded designs. Additionally, I spearheaded design strategies for events, crafting visuals that enhanced attendee experiences and reinforced brand presence.
-        </p>
+        <p>Carbon® is a 3D printing technology company helping businesses to develop better products and bring them to market in less time. Carbon is a venture-backed company headquartered in Redwood City, CA.</p>
+        <p>At Carbon, I played a pivotal role in the brand relaunch, driving the development of a refreshed visual identity and providing artistic direction for multiple marketing campaigns. I designed engaging promotional materials, developed a cohesive packaging system, and collaborated with partner brands to create seamless co-branded designs. Additionally, I spearheaded design strategies for events, crafting visuals that enhanced attendee experiences and reinforced brand presence.</p>
       </div>
+
       <div class="div2">
         <div class="image-grid">
-          <video
-              class="image2"
-              src="assets/carbon/carbon-intro.webm"
-              autoplay
-              muted
-              loop
-              playsinline
-            >
-              Your browser does not support the video tag.
-            </video>
-            <img
-              class="image2"
-              src="assets/carbon/carbon-factory.png"
-              alt="Your Image Description"
-            />
-            <img
-              class="image2"
-              src="assets/carbon/ces-carbon.png"
-              alt="Your Image Description"
-            />
-            <img
-              class="image2"
-              src="assets/carbon/ces-carbon-2.jpg"
-              alt="Your Image Description"
-            />
-            <img
-              class="image2"
-              src="assets/carbon/ces-carbon-3.png"
-              alt="Your Image Description"
-            />
-            <img
-              class="image2"
-              src="assets/carbon/ces-carbon-4.png"
-              alt="Your Image Description"
-            />
-            <video
-                class="image2"
-                src="assets/carbon/product-launch.webm"
-                autoplay
-                muted
-                loop
-                playsinline
-              >
-                Your browser does not support the video tag.
-              </video>
-              <img
-                class="image2"
-                src="assets/carbon/carbon-posters.png"
-                alt="Your Image Description"
-              />
-              <img
-                class="image2"
-                src="assets/carbon/books.png"
-                alt="Your Image Description"
-              />
-
-              <img
-                class="image2"
-                src="assets/carbon/part4.png"
-                alt="Your Image Description"
-              />
-              <img
-                class="image2"
-                src="assets/carbon/ideas.png"
-                alt="Your Image Description"
-              />
-          <img
-            class="image2"
-            src="assets/carbon/amvp.png"
-            alt="Your Image Description"
-          />
-          <img
-            class="image2"
-            src="assets/carbon/uma-bottles.png"
-            alt="Your Image Description"
-          />
-          <img
-            class="image2"
-            src="assets/carbon/typography.png"
-            alt="Your Image Description"
-          />
-
-          <video
-              class="full-video"
-              src="assets/carbon/lattice.webm"
-              autoplay
-              muted
-              loop
-              playsinline
-            >
-              Your browser does not support the video tag.
-            </video>
-
-
+          <div class="jrow">
+            <video class="video2 jr" src="assets/carbon/carbon-intro.webm" width="1280" height="720" style="--r:1.7778;aspect-ratio:1280/720" muted loop playsinline preload="metadata" data-auto></video>
+            <img class="image2 jr" src="assets/carbon/carbon-factory.webp" width="2000" height="1200" style="--r:1.6667;aspect-ratio:2000/1200" alt="Two long rows of Carbon 3D printers in a white production hall" loading="lazy" decoding="async" />
+          </div>
+          <div class="jrow">
+            <img class="image2 jr" src="assets/carbon/ces-carbon.webp" width="2000" height="1200" style="--r:1.6667;aspect-ratio:2000/1200" alt="The Carbon team at their trade show booth, one person riding a bike" loading="lazy" decoding="async" />
+            <img class="image2 jr" src="assets/carbon/ces-carbon-2.webp" width="2016" height="1307" style="--r:1.5425;aspect-ratio:2016/1307" alt="The Carbon booth from the aisle, with a hanging logo sign and purple edge lighting" loading="lazy" decoding="async" />
+          </div>
+          <figure class="half">
+            <img class="image2 half" src="assets/carbon/ces-carbon-3.webp" width="1920" height="1080" style="aspect-ratio:1920/1080" alt="Booth rendering: Make Radically Better Products and The Idea-to-Production Platform walls" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="half">
+            <img class="image2 half" src="assets/carbon/ces-carbon-4.webp" width="1920" height="1080" style="aspect-ratio:1920/1080" alt="Booth panels up close: Automotive, Industrial and Medtech, with lattice spheres on shelves" loading="lazy" decoding="async" />
+          </figure>
+          <div class="jrow">
+            <video class="video2 jr" src="assets/carbon/product-launch.webm" width="1280" height="720" style="--r:1.7778;aspect-ratio:1280/720" muted loop playsinline preload="metadata" data-auto></video>
+            <img class="image2 jr" src="assets/carbon/carbon-posters.webp" width="2000" height="1200" style="--r:1.6667;aspect-ratio:2000/1200" alt="The Story of 4D poster beside the Carbon DLS engineering handbook" loading="lazy" decoding="async" />
+          </div>
+          <figure class="half">
+            <img class="image2 half" src="assets/carbon/books.webp" width="2000" height="1200" style="aspect-ratio:2000/1200" alt="Materials guide, Lattice Design Handbook and data sheets" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="half">
+            <img class="image2 half" src="assets/carbon/part4.webp" width="2000" height="1200" style="aspect-ratio:2000/1200" alt="3D printed parts: a bike saddle, a lattice midsole, grips and brackets" loading="lazy" decoding="async" />
+          </figure>
+          <div class="jrow">
+            <img class="image2 jr" src="assets/carbon/ideas.webp" width="1920" height="1080" style="--r:1.7778;aspect-ratio:1920/1080" alt="Campaign image: New ideas require new ways of working, a classical statue beside three printers" loading="lazy" decoding="async" />
+            <img class="image2 jr" src="assets/carbon/amvp.webp" width="2000" height="1200" style="--r:1.6667;aspect-ratio:2000/1200" alt="RPU 130 campaign: Ask an Additive Expert, with a person in sunglasses and a blue Carbon jacket" loading="lazy" decoding="async" />
+          </div>
+          <figure class="half">
+            <img class="image2 half" src="assets/carbon/uma-bottles.webp" width="2000" height="1200" style="aspect-ratio:2000/1200" alt="Three UMA 90 resin bottles with magenta, yellow and cyan labels" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="half">
+            <img class="image2 half" src="assets/carbon/typography.webp" width="2000" height="1200" style="aspect-ratio:2000/1200" alt="3D printed lattice lettering hanging from a build platform" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="full">
+            <video class="video2 full" src="assets/carbon/lattice.webm" width="1920" height="1080" style="aspect-ratio:1920/1080" muted loop playsinline preload="metadata" data-auto></video>
+          </figure>
         </div>
       </div>
-      <!-- Add more images as needed -->
     </div>
 
-    <!-- Theme Controls -->
     <div class="theme-controls">
-      <!-- Light/Dark Slider -->
       <div class="theme-slider" role="radiogroup" aria-label="Theme mode">
-        <button class="slider-button" data-theme="light" aria-label="Light mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="true" data-theme="light" aria-label="Light mode">
           <span class="material-symbols-outlined">sunny</span>
         </button>
         <div class="slider-track">
           <div class="slider-thumb"></div>
         </div>
-        <button class="slider-button" data-theme="dark" aria-label="Dark mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="false" data-theme="dark" aria-label="Dark mode">
           <span class="material-symbols-outlined">bedtime</span>
         </button>
       </div>
     </div>
 
-    <script src="js/theme-switcher.js"></script>
-    <script src="js/lightbox.js"></script>
+    <script src="js/theme-switcher.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
+    <script src="js/case-page.js" defer></script>
   </body>
 </html>

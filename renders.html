@@ -3,133 +3,68 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>🎥</text></svg>">
+    <title>Various 3D Renderings / Animations — Ivan Chen</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.95em' font-size='80'>🎥</text></svg>" />
 
-    <!--title in bar of the browser-->
-        <script language=javascript>
-          var title = new MovingTitle("   Various 3D Renderings", 110, 50);
-          title.init();
-          function MovingTitle(writeText, interval, visibleLetters) {
-            var _instance = {};
-            var _currId = 0;
-            var _numberOfLetters = writeText.length;
-            function updateTitle() {
-              _currId += 1;
-              if (_currId > _numberOfLetters - 1) {
-                _currId = 0;
-              }
-              var startId = _currId;
-              var endId = startId + visibleLetters;
-              var finalText;
-              if (endId < _numberOfLetters - 1) {
-                finalText = writeText.substring(startId, endId);
-              } else {
-                var cappedEndId = _numberOfLetters;
-                endId = endId - cappedEndId;
-                finalText = writeText.substring(startId, cappedEndId) + writeText.substring(0, endId);
-              }
-              document.title = finalText;
-            }
-            _instance.init = function() {
-              setInterval(updateTitle, interval);
-            };
-            return _instance;
-          }
-        </script>
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fragment+Mono:ital@0;1&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-    <!-- Material Symbols -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
-
-    <!-- import the webpage's stylesheet -->
     <link rel="stylesheet" href="css/styles.css" />
 
-    <!-- import the webpage's javascript file -->
+    <script src="js/moving-title.js" data-title="   Various 3D Renderings" defer></script>
   </head>
 
-  <body>
+  <body class="page-case">
     <div class="parent">
       <div class="div1">
-        <a href="index.html">Back</a>  <br />
-        <b>Various 3D renderings / animations</b>
+        <a href="index.html">Back</a><br />
+        <b>Various 3D renderings / animations</b><br />
+        <br />
 
-<br>
-<br>
-        <p>
-          Created with Blender, and Unreal Engine 5. </br></br>
-
-        </p>
+        <p>Created with Blender, and Unreal Engine 5.</p>
       </div>
+
       <div class="div2">
-          <div class="image-grid">
-        <video
-            class="image"
-            src="assets/renders/zendonut.webm"
-            autoplay
-            muted
-            loop playsinline
-          >
-        </video>
-            <video
-                class="image"
-                src="assets/renders/bart.webm"
-                autoplay
-                muted
-                loop playsinline
-              >
-            </video>
-
-              <video
-                  class="image"
-                  src="assets/renders/white-rabbit.webm"
-                  autoplay
-                  muted
-                  loop playsinline
-                >
-              </video>
-              <video
-                  class="image"
-                  src="assets/renders/brutal.webm"
-                  autoplay
-                  muted
-                  loop playsinline
-                >
-              </video>
-              <img
-                class="image"
-                src="assets/renders/doorbell.jpg"
-                alt="Your Image Description"
-              />
-              <img
-                class="image"
-                src="assets/renders/desert.png"
-                alt="Your Image Description"
-              />
-
+        <div class="image-grid">
+          <figure class="half">
+            <video class="video2 half" src="assets/renders/zendonut.webm" width="1920" height="1080" style="aspect-ratio:1920/1080" muted loop playsinline preload="metadata" data-auto></video>
+          </figure>
+          <figure class="half">
+            <video class="video2 half" src="assets/renders/bart.webm" width="1920" height="1080" style="aspect-ratio:1920/1080" muted loop playsinline preload="metadata" data-auto></video>
+          </figure>
+          <figure class="half">
+            <video class="video2 half" src="assets/renders/white-rabbit.webm" width="1920" height="1080" style="aspect-ratio:1920/1080" muted loop playsinline preload="metadata" data-auto></video>
+          </figure>
+          <figure class="half">
+            <video class="video2 half" src="assets/renders/brutal.webm" width="1920" height="1080" style="aspect-ratio:1920/1080" muted loop playsinline preload="metadata" data-auto></video>
+          </figure>
+          <figure class="half">
+            <img class="image2 half" src="assets/renders/doorbell.webp" width="1920" height="1080" style="aspect-ratio:1920/1080" alt="Render of a white door with vines standing alone in a calm sea" loading="lazy" decoding="async" />
+          </figure>
+          <figure class="half">
+            <img class="image2 half" src="assets/renders/desert.webp" width="1920" height="1080" style="aspect-ratio:1920/1080" alt="Render of a black monolith in a red rock desert" loading="lazy" decoding="async" />
+          </figure>
         </div>
       </div>
-      <!-- Add more images as needed -->
     </div>
-    <!-- Theme Controls -->
+
     <div class="theme-controls">
-      <!-- Light/Dark Slider -->
       <div class="theme-slider" role="radiogroup" aria-label="Theme mode">
-        <button class="slider-button" data-theme="light" aria-label="Light mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="true" data-theme="light" aria-label="Light mode">
           <span class="material-symbols-outlined">sunny</span>
         </button>
         <div class="slider-track">
           <div class="slider-thumb"></div>
         </div>
-        <button class="slider-button" data-theme="dark" aria-label="Dark mode">
+        <button type="button" class="slider-button" role="radio" aria-checked="false" data-theme="dark" aria-label="Dark mode">
           <span class="material-symbols-outlined">bedtime</span>
         </button>
       </div>
     </div>
 
-    <script src="js/theme-switcher.js"></script>
-    <script src="js/lightbox.js"></script>
+    <script src="js/theme-switcher.js" defer></script>
+    <script src="js/lightbox.js" defer></script>
+    <script src="js/case-page.js" defer></script>
   </body>
 </html>
