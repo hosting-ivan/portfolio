@@ -108,7 +108,7 @@ body {
 ----------------------------------- */
 .parent {
   display: grid;
-  grid-template-columns: clamp(275px, 21vw, 330px) minmax(0, 1fr);
+  grid-template-columns: max-content minmax(0, 1fr);
   grid-template-rows: auto 1fr;
   column-gap: clamp(32px, 4vw, 64px);
   row-gap: 2.5em;
@@ -172,12 +172,20 @@ nav ul {
   list-style: none;
   padding: 0;
   margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4em;
 }
 
 nav li {
   margin: 0;
   padding: 0;
-  line-height: 1.5;
+  line-height: 1.4;
+}
+
+nav a {
+  display: inline-block;
+  white-space: nowrap;
 }
 
 p {
@@ -189,7 +197,7 @@ p {
   margin-top: 1em;
 }
 
-/* Inline prose links: underline at rest, underline + overline on hover (exj.css) */
+/* All links, menu included: underline at rest, a thicker underline on hover (an overline read as underlining the line above) */
 a {
   color: var(--fg);
   text-decoration: underline;
@@ -200,18 +208,7 @@ a {
 a:hover,
 a:focus-visible,
 a:active {
-  text-decoration: underline overline;
-}
-
-/* Directory / menu links: clean no-underline at rest, underline on hover */
-nav a {
-  text-decoration: none;
-}
-
-nav a:hover,
-nav a:focus-visible,
-nav a:active {
-  text-decoration: underline;
+  text-decoration-thickness: 2px;
 }
 
 a:focus-visible,
@@ -313,6 +310,14 @@ button:focus-visible {
 }
 
 @media (max-width: 599px) {
+  .parent {
+    padding: 20px 18px 56px;
+  }
+
+  nav a {
+    font-size: clamp(11.5px, 3.45vw, 14.5px);
+  }
+
   .image-grid {
     grid-template-columns: 1fr;
   }
