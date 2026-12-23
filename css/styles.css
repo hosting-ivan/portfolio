@@ -1,0 +1,500 @@
+/* ---------------------------------
+   Design Tokens — Experimental Jetset (exj.css)
+----------------------------------- */
+:root {
+  --font-sans: "Work Sans", Helvetica, Arial, sans-serif;
+
+  --text-size: 14.5px;
+  --line-height: 1.45;
+  --gap: 1em;
+
+  --bg: #ffffff;
+  --fg: #000000;
+  --fg-muted: #666666;
+  --track: #d9d9d9;
+  --thumb: #000000;
+  --media-bg: #f2f2f2;
+}
+
+body.theme-dark {
+  --bg: #0a0a0a;
+  --fg: #f2f2f2;
+  --fg-muted: #8f8f8f;
+  --track: #333333;
+  --thumb: #f2f2f2;
+  --media-bg: #161616;
+}
+
+/* ---------------------------------
+   Reset & Base
+----------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100%;
+  background: var(--bg);
+  color: var(--fg);
+  overflow-x: hidden;
+
+  font-family: var(--font-sans);
+  font-size: var(--text-size);
+  font-weight: 400;
+  line-height: var(--line-height);
+  letter-spacing: -0.008em;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 95%;
+  font-feature-settings: "kern";
+
+  scrollbar-width: thin;
+  scrollbar-color: var(--track) transparent;
+}
+
+*::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+*::-webkit-scrollbar-track,
+*::-webkit-scrollbar-corner {
+  background: transparent;
+}
+
+*::-webkit-scrollbar-thumb {
+  background: var(--track);
+}
+
+/* ---------------------------------
+   Typography & Links (Uniform 1em Scale)
+----------------------------------- */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0 0 0.5em;
+  font-size: 1em;
+  font-weight: 600;
+  line-height: var(--line-height);
+}
+
+p {
+  margin: 0;
+  text-wrap: pretty;
+}
+
+b,
+strong,
+.step-title {
+  font-weight: 600;
+}
+
+a {
+  color: var(--fg);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+
+a:hover,
+a:focus-visible,
+a:active {
+  text-decoration: underline overline;
+}
+
+a:focus-visible,
+button:focus-visible {
+  outline: 1px solid var(--fg);
+  outline-offset: 2px;
+}
+
+/* ---------------------------------
+   Case Study Layout (Non-Scrollable Column)
+----------------------------------- */
+.parent {
+  display: grid;
+  grid-template-columns: clamp(260px, 21vw, 330px) minmax(0, 1fr);
+  column-gap: clamp(32px, 4vw, 64px);
+  max-width: 1760px;
+  margin: 0 auto;
+  padding: clamp(24px, 3vw, 44px) clamp(24px, 3.5vw, 56px) clamp(48px, 5vw, 72px);
+  align-items: start;
+}
+
+.div1 {
+  grid-area: 1 / 1 / 2 / 2;
+}
+
+/* Separate the Back navigation link cleanly from the project title */
+.div1 > a:first-child {
+  display: inline-block;
+  margin-bottom: 1.5em;
+  text-decoration: none;
+}
+
+.div1 > a:first-child:hover,
+.div1 > a:first-child:focus-visible {
+  text-decoration: underline;
+}
+
+.div1 p {
+  max-width: 40em;
+}
+
+.div1 p + p {
+  margin-top: 1em;
+}
+
+.div2 {
+  grid-area: 1 / 2 / 2 / 3;
+  scroll-behavior: smooth;
+  container-type: inline-size;
+  min-width: 0;
+}
+
+/* Metadata & Jump Links */
+.meta {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.2em 1.25em;
+  margin: 0;
+}
+
+.meta dt {
+  color: var(--fg-muted);
+}
+
+.meta dd {
+  margin: 0;
+}
+
+.jump-links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3em;
+  margin: 1.5em 0 0;
+}
+
+.jump-link {
+  text-decoration: none;
+}
+
+.jump-link:hover,
+.jump-link:focus-visible {
+  text-decoration: underline;
+}
+
+/* ---------------------------------
+   Media Grid & Figures
+----------------------------------- */
+.image-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: var(--gap);
+  row-gap: 1.5em;
+  padding: 0;
+  grid-auto-rows: min-content;
+  align-items: start;
+}
+
+@container (min-width: 520px) {
+  .image-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.image-grid > .full {
+  grid-column: 1 / -1;
+}
+
+.image-grid > .half {
+  grid-column: auto;
+}
+
+.image-grid > figure {
+  margin: 0;
+  min-width: 0;
+}
+
+/* Justified rows: different aspect ratios share one height */
+.image-grid > .jrow {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+@container (min-width: 520px) {
+  .image-grid > .jrow {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+
+  .jrow > * {
+    flex: var(--r) 1 0;
+    min-width: 0;
+  }
+}
+
+/* Sets of three or more (e.g. poster strips) stay horizontal on phones too */
+.image-grid > .jrow:has(> :nth-child(3)) {
+  flex-direction: row;
+  align-items: flex-start;
+}
+
+.jrow:has(> :nth-child(3)) > * {
+  flex: var(--r) 1 0;
+  min-width: 0;
+}
+
+/* Media elements */
+.image2,
+.video2 {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  background: var(--media-bg);
+  cursor: zoom-in;
+  transition: opacity 0.2s ease;
+  pointer-events: auto;
+}
+
+.video2 {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+}
+
+.image2:hover,
+.video2:hover {
+  opacity: 0.9;
+}
+
+/* Captions & In-Grid Case Text */
+.cap {
+  margin: 0.5em 0 0;
+  font-size: 1em;
+  line-height: var(--line-height);
+  color: var(--fg-muted);
+}
+
+.image-grid > p.cap {
+  margin-top: -1em;
+}
+
+.case-text {
+  max-width: 44em;
+  padding: 1em 0;
+}
+
+.case-text h3 {
+  margin: 0 0 1em;
+}
+
+.case-text h4 {
+  margin: 0 0 0.35em;
+}
+
+/* ---------------------------------
+   Slideshow (Form Energy)
+----------------------------------- */
+.slideshow {
+  grid-column: span 2;
+}
+
+.slideshow-track {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.slide.active {
+  opacity: 1;
+}
+
+.slideshow-dots {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 2;
+}
+
+.dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  border: none;
+  background: var(--track);
+  cursor: pointer;
+  padding: 0;
+  transition: background 0.2s ease;
+}
+
+.dot.active {
+  background: var(--fg);
+}
+
+/* ---------------------------------
+   Responsive Breakpoints
+----------------------------------- */
+@media (max-width: 904px) {
+  .parent {
+    display: block;
+  }
+
+  .div1 {
+    margin-bottom: 2.5em;
+  }
+
+  .div1 p {
+    max-width: 56ch;
+  }
+}
+
+/* ---------------------------------
+   Lightbox Modal
+----------------------------------- */
+.lightbox-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.92);
+  z-index: 9999;
+  cursor: zoom-out;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(20px, 3vw, 48px);
+}
+
+.lightbox-overlay.active {
+  display: flex;
+}
+
+.lightbox-content {
+  max-width: 95vw;
+  max-height: 95vh;
+  object-fit: contain;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: 16px;
+  right: 24px;
+  color: white;
+  font-size: 32px;
+  font-weight: 400;
+  cursor: pointer;
+  z-index: 10000;
+  user-select: none;
+  background: none;
+  border: none;
+  padding: 0;
+  line-height: 1;
+}
+
+.lightbox-close:hover,
+.lightbox-close:focus-visible {
+  opacity: 0.7;
+}
+
+/* ---------------------------------
+   Minimal Borderless Theme Controls
+----------------------------------- */
+.theme-controls {
+  position: fixed;
+  bottom: clamp(14px, 1.8vw, 24px);
+  left: clamp(14px, 1.8vw, 24px);
+  z-index: 1000;
+  transition: opacity 0.25s ease;
+}
+
+.theme-slider {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 6px;
+  background: var(--bg);
+}
+
+.slider-button {
+  width: 24px;
+  height: 24px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.slider-button span {
+  font-size: 16px;
+  color: var(--fg);
+  opacity: 0.35;
+  transition: opacity 0.2s ease;
+}
+
+.slider-button.active span,
+.slider-button:hover span {
+  opacity: 1;
+}
+
+.slider-track {
+  width: 30px;
+  height: 14px;
+  background: var(--track);
+  border-radius: 999px;
+  position: relative;
+  cursor: pointer;
+}
+
+.slider-thumb {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: var(--thumb);
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+  transition: left 0.2s ease;
+  cursor: grab;
+  user-select: none;
+}
+
+.slider-thumb:active {
+  cursor: grabbing;
+}
+
+.slider-thumb.dragging {
+  transition: none;
+}
+
+.slider-thumb.dark {
+  left: 18px;
+}
