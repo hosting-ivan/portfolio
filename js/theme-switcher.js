@@ -1,138 +1,120 @@
-// Theme Switcher - Light/Dark slider only
-
-(function() {
+// Light/Dark theme slider with localStorage persistence
+(function () {
   const sliderButtons = document.querySelectorAll('.slider-button');
   const sliderTrack = document.querySelector('.slider-track');
   const sliderThumb = document.querySelector('.slider-thumb');
   const themeControls = document.querySelector('.theme-controls');
 
-  let currentTheme = localStorage.getItem('colorTheme') || null;
-
   function applyTheme(theme) {
+    const resolved = theme === 'dark' ? 'dark' : 'light';
     document.body.classList.remove('theme-light', 'theme-dark');
+    document.body.classList.add(`theme-${resolved}`);
 
-    if (theme === 'light') {
-      document.body.classList.add('theme-light');
-    } else if (theme === 'dark') {
-      document.body.classList.add('theme-dark');
-    }
-
-    sliderButtons.forEach(btn => {
-      btn.classList.toggle('active', btn.getAttribute('data-theme') === theme);
+    sliderButtons.forEach((btn) => {
+      const isActive = btn.dataset.theme === resolved;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-checked', String(isActive));
     });
 
     if (sliderThumb) {
       sliderThumb.style.left = '';
-      sliderThumb.classList.toggle('dark', theme === 'dark');
+      sliderThumb.classList.toggle('dark', resolved === 'dark');
     }
   }
 
-  // Apply saved theme, or default to light on all pages
-  if (currentTheme) {
-    applyTheme(currentTheme);
-  } else {
-    currentTheme = 'light';
-    applyTheme('light');
+  function setTheme(theme) {
+    applyTheme(theme);
+    try {
+      localStorage.setItem('colorTheme', theme);
+    } catch {
+      // Ignore storage errors in restricted browsing modes
+    }
   }
 
-  // Slider button click
-  sliderButtons.forEach(button => {
-    button.addEventListener('click', function() {
-      currentTheme = this.getAttribute('data-theme');
-      applyTheme(currentTheme);
-      localStorage.setItem('colorTheme', currentTheme);
-    });
+  let initialTheme = 'light';
+  try {
+    initialTheme = localStorage.getItem('colorTheme') || 'light';
+  } catch {
+    initialTheme = 'light';
+  }
+  applyTheme(initialTheme);
 
-    button.addEventListener('keydown', function(e) {
-      if (e.key === 'Enter' || e.key === ' ') {
-        e.preventDefault();
-        this.click();
-      }
+  // Slider button clicks
+  sliderButtons.forEach((button) => {
+    button.addEventListener('click', () => {
+      setTheme(button.dataset.theme);
     });
   });
 
   // Slider track click
   if (sliderTrack) {
-    sliderTrack.addEventListener('click', function(e) {
-      const rect = this.getBoundingClientRect();
-      const clickX = e.clientX - rect.left;
-      currentTheme = clickX < rect.width / 2 ? 'light' : 'dark';
-      applyTheme(currentTheme);
-      localStorage.setItem('colorTheme', currentTheme);
+    sliderTrack.addEventListener('click', (e) => {
+      const rect = sliderTrack.getBoundingClientRect();
+      setTheme(e.clientX - rect.left < rect.width / 2 ? 'light' : 'dark');
     });
   }
 
-  // Drag support for slider thumb
-  if (sliderThumb) {
+  // Drag support (mouse & touch)
+  if (sliderThumb && sliderTrack) {
     let isDragging = false;
 
-    sliderThumb.addEventListener('mousedown', function(e) {
+    const getClientX = (e) =>
+      e.touches ? e.touches[0].clientX : e.changedTouches ? e.changedTouches[0].clientX : e.clientX;
+
+    const onStart = (e) => {
       isDragging = true;
-      this.classList.add('dragging');
+      sliderThumb.classList.add('dragging');
       e.preventDefault();
-    });
+    };
 
-    document.addEventListener('mousemove', function(e) {
-      if (!isDragging || !sliderTrack) return;
+    const onMove = (e) => {
+      if (!isDragging) return;
       const rect = sliderTrack.getBoundingClientRect();
-      const clampedX = Math.max(2, Math.min(e.clientX - rect.left - 10, rect.width - 22));
-      sliderThumb.style.left = clampedX + 'px';
-    });
+      const thumbW = sliderThumb.offsetWidth;
+      const clampedX = Math.max(2, Math.min(getClientX(e) - rect.left - thumbW / 2, rect.width - thumbW - 2));
+      sliderThumb.style.left = `${clampedX}px`;
+    };
 
-    document.addEventListener('mouseup', function(e) {
+    const onEnd = (e) => {
       if (!isDragging) return;
       isDragging = false;
       sliderThumb.classList.remove('dragging');
       const rect = sliderTrack.getBoundingClientRect();
-      currentTheme = e.clientX - rect.left < rect.width / 2 ? 'light' : 'dark';
-      applyTheme(currentTheme);
-      localStorage.setItem('colorTheme', currentTheme);
-    });
+      setTheme(getClientX(e) - rect.left < rect.width / 2 ? 'light' : 'dark');
+    };
 
-    sliderThumb.addEventListener('touchstart', function(e) {
-      isDragging = true;
-      this.classList.add('dragging');
-      e.preventDefault();
-    });
+    sliderThumb.addEventListener('mousedown', onStart);
+    document.addEventListener('mousemove', onMove);
+    document.addEventListener('mouseup', onEnd);
 
-    document.addEventListener('touchmove', function(e) {
-      if (!isDragging || !sliderTrack) return;
-      const rect = sliderTrack.getBoundingClientRect();
-      const clampedX = Math.max(2, Math.min(e.touches[0].clientX - rect.left - 10, rect.width - 22));
-      sliderThumb.style.left = clampedX + 'px';
-    });
-
-    document.addEventListener('touchend', function(e) {
-      if (!isDragging) return;
-      isDragging = false;
-      sliderThumb.classList.remove('dragging');
-      const rect = sliderTrack.getBoundingClientRect();
-      currentTheme = e.changedTouches[0].clientX - rect.left < rect.width / 2 ? 'light' : 'dark';
-      applyTheme(currentTheme);
-      localStorage.setItem('colorTheme', currentTheme);
-    });
+    sliderThumb.addEventListener('touchstart', onStart, { passive: false });
+    document.addEventListener('touchmove', onMove, { passive: true });
+    document.addEventListener('touchend', onEnd);
   }
 
-  // Fade controls on scroll
+  // Fade theme controls while scrolled
   if (themeControls) {
     let ticking = false;
 
-    themeControls.addEventListener('mouseenter', function() {
-      this.style.opacity = '1';
+    themeControls.addEventListener('mouseenter', () => {
+      themeControls.style.opacity = '1';
     });
 
-    themeControls.addEventListener('mouseleave', function() {
-      if (window.scrollY > 100) this.style.opacity = '0.3';
+    themeControls.addEventListener('mouseleave', () => {
+      if (window.scrollY > 100) themeControls.style.opacity = '0.3';
     });
 
-    window.addEventListener('scroll', function() {
-      if (!ticking) {
-        window.requestAnimationFrame(function() {
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (ticking) return;
+        ticking = true;
+        window.requestAnimationFrame(() => {
           themeControls.style.opacity = window.scrollY > 100 ? '0.3' : '1';
           ticking = false;
         });
-        ticking = true;
-      }
-    }, { passive: true });
+      },
+      { passive: true }
+    );
   }
 })();
