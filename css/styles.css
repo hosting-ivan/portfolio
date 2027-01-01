@@ -1,5 +1,5 @@
 /* ---------------------------------
-   Design Tokens — Experimental Jetset (exj.css)
+   Design Tokens
 ----------------------------------- */
 :root {
   --font-sans: "Work Sans", Helvetica, Arial, sans-serif;
@@ -73,7 +73,7 @@ body {
 }
 
 /* ---------------------------------
-   Typography & Links (Uniform 1em Scale)
+   Typography & Links
 ----------------------------------- */
 h1,
 h2,
@@ -118,7 +118,7 @@ button:focus-visible {
 }
 
 /* ---------------------------------
-   Case Study Layout (Non-Scrollable Column)
+   Case Study Layout
 ----------------------------------- */
 .parent {
   display: grid;
@@ -134,7 +134,6 @@ button:focus-visible {
   grid-area: 1 / 1 / 2 / 2;
 }
 
-/* Separate the Back navigation link cleanly from the project title */
 .div1 > a:first-child {
   display: inline-block;
   margin-bottom: 1.5em;
@@ -225,7 +224,6 @@ button:focus-visible {
   min-width: 0;
 }
 
-/* Justified rows: different aspect ratios share one height */
 .image-grid > .jrow {
   grid-column: 1 / -1;
   display: flex;
@@ -245,7 +243,6 @@ button:focus-visible {
   }
 }
 
-/* Sets of three or more (e.g. poster strips) stay horizontal on phones too */
 .image-grid > .jrow:has(> :nth-child(3)) {
   flex-direction: row;
   align-items: flex-start;
@@ -423,7 +420,7 @@ button:focus-visible {
 }
 
 /* ---------------------------------
-   Minimal Borderless Theme Controls
+   Theme Controls
 ----------------------------------- */
 .theme-controls {
   position: fixed;

@@ -1,6 +1,4 @@
-/* Form Energy system drawings (form.html).
-   Every rule is scoped to .fs so nothing leaks into the rest of the portfolio.
-   The mode class (charge, standby, discharge, stopped) is set by js/form-system.js. */
+/* Form Energy system drawings */
 .fs, .fs * { box-sizing: border-box; margin: 0; padding: 0; }
 .fs { --ground: #E8E8E8; --surface: #EFEFEF; --line: #2B2B2B; --line-mid: #8A8A8A; --line-faint: #D0D0D0; --amber: #F7A93B; --amber-ui: #FBC370; --rust: #C97435; --iron-metal: #DCDFE2; --ink: #111111; --ink-muted: #5A5A5A; --standby-dot: #A39B8E; --face: #ECECEC; --face-top: #F4F4F4; --face-side: #DFDFDF; --amber-shade: #E39328; --mono-size: 10.5px; --font-sans: 'Inter', system-ui, -apple-system, sans-serif; --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
 .fs .dwg { stroke: var(--line); stroke-width: 0.85; stroke-linejoin: round; stroke-linecap: round; }
@@ -36,7 +34,7 @@
 #svg-hw-led { transition: fill 0.3s ease; }
 .fs.standby #svg-hw-led { fill: #A39B8E; }
 .fs.stopped #svg-hw-led { fill: #E8E8E8; }
-/* Map: speeds, widths and fills are set each frame by js/form-system.js */
+/* Map */
 .fs .turbine-rotor { transform-box: view-box; transform-origin: 0 0; }
 .fs .pv-lit { fill: var(--amber-ui); stroke: none; opacity: 0; }
 .fs .win { fill: var(--amber-ui); stroke-width: 0.6; }
@@ -206,7 +204,7 @@
 @keyframes lorry-out { from { opacity: 0; transform: none; } 8%, 90% { opacity: 1; } to { opacity: 0; transform: translate(207.4px, -119.7px); } }
 .fs .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-/* Tiles: always light, like the videos around them */
+/* Tiles */
 .fs {
   --ground: #F4F4F4; --surface: #FAFAFA; --face: #F9F9F9; --face-top: #FFFFFF; --face-side: #EAEAEA;
   color: var(--ink); font-family: var(--font-sans); line-height: 1.5; letter-spacing: normal;
