@@ -16,7 +16,8 @@
 .fs .dwg-seam { stroke-width: 0.7; }
 .fs .dwg-hair { stroke: #9A9A9A; stroke-width: 0.55; }
 .fs .dwg-bus { stroke-width: 0.9; }
-.fs .dwg-flow { stroke: var(--amber); stroke-width: 2; stroke-dasharray: 5 13; transition: opacity 0.3s ease; }
+.fs .dwg-flow { stroke: #F9C987; stroke-width: 3; stroke-dasharray: 9 15; }
+.fs .dwg-flow.stored { stroke: var(--amber); }
 .fs .dwg-node { fill: var(--ground); stroke-width: 0.9; }
 .fs .dwg-arm { stroke-width: 1.4; }
 .fs .dwg-label { font-family: var(--font-mono); font-size: 11.5px; fill: var(--ink-muted); }
@@ -35,26 +36,11 @@
 #svg-hw-led { transition: fill 0.3s ease; }
 .fs.standby #svg-hw-led { fill: #A39B8E; }
 .fs.stopped #svg-hw-led { fill: #E8E8E8; }
-@keyframes rotor-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-.fs .turbine-rotor { transform-box: view-box; transform-origin: 0 0; animation: rotor-spin 2.8s linear infinite; }
-.fs .turbine-rotor.rear { animation-duration: 3.4s; animation-delay: -0.6s; }
-.fs.standby .turbine-rotor { animation-duration: 5.5s; }
-.fs.discharge .turbine-rotor { animation-duration: 24s; }
-.fs.stopped .turbine-rotor { animation-duration: 5.5s; }
-@keyframes sys-fwd { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
-@keyframes sys-rev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 36; } }
-.fs .flow-gen { animation: sys-fwd 1.0s linear infinite; opacity: 1; }
-.fs.standby .flow-gen { animation-duration: 1.6s; opacity: 0.8; }
-.fs.discharge .flow-gen { animation-duration: 2.4s; opacity: 0.6; }
-.fs.stopped .flow-gen { animation-duration: 1.6s; opacity: 0.8; }
-.fs .flow-grid { animation: sys-fwd 1.3s linear infinite; opacity: 0.95; }
-.fs.discharge .flow-grid { animation-duration: 1.3s; opacity: 0.95; }
-.fs .flow-charge-in { animation: sys-fwd 1.1s linear infinite; opacity: 1; }
-.fs.standby .flow-charge-in { animation: none; opacity: 0; }
-.fs.discharge .flow-charge-in { animation: none; opacity: 0; }
-.fs.stopped .flow-charge-in { animation: none; opacity: 0; }
-.fs .flow-discharge-out { animation: sys-fwd 1.1s linear infinite; opacity: 0; }
-.fs.discharge .flow-discharge-out { opacity: 1; }
+/* Map: speeds, widths and fills are set each frame by js/form-system.js */
+.fs .turbine-rotor { transform-box: view-box; transform-origin: 0 0; }
+.fs .pv-lit { fill: var(--amber-ui); stroke: none; opacity: 0; }
+.fs .win { fill: var(--amber-ui); stroke-width: 0.6; }
+.fs .level { fill: var(--amber); stroke-width: 0.7; }
 #sys-breaker-arm { transition: transform 0.38s cubic-bezier(.4, 0, .2, 1); }
 .fs.stopped #sys-breaker-arm { transform: rotate(-36deg); }
 @keyframes iso-bus-charge { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: 36; } }
@@ -170,6 +156,12 @@
 .fs .ch-dim { fill: none; stroke: var(--line); stroke-width: 0.7; }
 .fs .ch-tick { stroke: var(--line); stroke-width: 1.4; }
 .fs .ch-dimtext { font-family: var(--font-sans); font-size: 15px; font-weight: 400; fill: var(--ink); }
+.fs .ch-ghost { fill: none; stroke: var(--line-faint); stroke-width: 1.2; stroke-linejoin: round; }
+.fs .ch-day { transition: fill 0.3s ease; }
+.fs .ch-day.active { fill: var(--ink); font-weight: 600; }
+.fs .ch-today { stroke: var(--line); stroke-width: 2; }
+.fs .ch-fade { opacity: 0; transition: opacity 0.35s ease; }
+.fs .ch-fade.on { opacity: 1; }
 .fs .ch-play { stroke: var(--line); stroke-width: 1.2; }
 .fs .ch-handle { fill: var(--line); }
 .fs .ch-dot { fill: var(--amber); stroke: var(--line); stroke-width: 1.2; }
@@ -178,7 +170,6 @@
 .fs .phases button:hover { color: var(--ink); }
 .fs .phases button.active { color: var(--ink); border-top-color: var(--amber); }
 .fs .louver { opacity: var(--louver, 1); }
-#stage-storage .active { --mod-top: var(--amber); --mod-face: var(--face-top); }
 .fs .iso-svg-wrap svg { display: block; width: 100%; max-width: 860px; margin-left: auto; height: auto; }
 .fs .th-axis { fill: none; stroke: var(--amber); stroke-width: 1.3; stroke-dasharray: 3 3; }
 .fs .th-node { fill: var(--amber); stroke: var(--line); stroke-width: 0.85; }
