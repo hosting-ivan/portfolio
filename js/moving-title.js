@@ -1,4 +1,4 @@
-// Scrolling browser tab title (respects prefers-reduced-motion)
+// Scrolling tab title
 (function () {
   const script = document.currentScript;
   const text = script && script.dataset.title;

@@ -1,4 +1,4 @@
-// Shared media behaviors: reliable viewport-based video playback & optional slideshows
+// Video playback and slideshows
 (function () {
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -36,10 +36,9 @@
     }
   }
 
-  // Play looping muted videos whenever they are in or near the viewport
+  // Video playback
   const videos = document.querySelectorAll('video[data-auto], video[autoplay]');
   if (videos.length) {
-    // Start visible videos immediately without waiting for the first observer tick
     videos.forEach((video) => {
       if (isNearViewport(video)) {
         video.dataset.inView = '1';
@@ -82,7 +81,7 @@
     window.addEventListener('pointerdown', resumeVisible, { once: true, passive: true });
   }
 
-  // Optional dot-controlled slideshows (e.g. Form Energy)
+  // Slideshows
   document.querySelectorAll('.slideshow').forEach((slideshow) => {
     const slides = slideshow.querySelectorAll('.slide');
     const dots = slideshow.querySelectorAll('.dot');

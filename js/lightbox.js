@@ -1,4 +1,4 @@
-// Lightbox viewer for case study images and videos
+// Lightbox
 document.addEventListener('DOMContentLoaded', () => {
   const images = document.querySelectorAll('.image2');
   const videos = document.querySelectorAll('.video2');

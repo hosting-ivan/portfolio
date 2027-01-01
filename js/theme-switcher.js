@@ -1,4 +1,4 @@
-// Light/Dark theme slider with localStorage persistence
+// Light/dark theme slider
 (function () {
   const sliderButtons = document.querySelectorAll('.slider-button');
   const sliderTrack = document.querySelector('.slider-track');
@@ -27,7 +27,6 @@
     try {
       localStorage.setItem('colorTheme', theme);
     } catch {
-      // Ignore storage errors in restricted browsing modes
     }
   }
 
@@ -54,7 +53,7 @@
     });
   }
 
-  // Drag support (mouse & touch)
+  // Drag support
   if (sliderThumb && sliderTrack) {
     let isDragging = false;
 
@@ -92,7 +91,7 @@
     document.addEventListener('touchend', onEnd);
   }
 
-  // Fade theme controls while scrolled
+  // Fade controls on scroll
   if (themeControls) {
     let ticking = false;
 
