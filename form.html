@@ -218,7 +218,7 @@
 </div>
 <div class="map"><svg viewBox="0 12 1280 282" fill="none" xmlns="http://www.w3.org/2000/svg"
                role="img" aria-label="Wind and solar feed a substation, which charges the enclosures of Block 04. Block 04 and the substation both feed the transmission line to demand.">
-            <!-- Buses: 30-degree runs only, drawn behind the equipment -->
+            <!-- Buses -->
             <g class="dwg">
               <path class="dwg-bus" d="M183.4,236.9 L198.8,245.8 L290.2,193"/>
               <path id="flow-gen" class="dwg-flow" d="M183.4,236.9 L198.8,245.8 L290.2,193"/>
@@ -236,7 +236,7 @@
               <path id="flow-supply-2" class="dwg-flow stored" d="M939.3,174.5 Q1023.5,190.5 1107.8,137.5"/>
             </g>
 
-            <!-- Generation: turbines and a three-bay array -->
+            <!-- Generation -->
             <g id="stage-generation" class="dwg">
               <polygon class="f-amber" points="107.3,171 116,176 116,170 107.3,165"/>
               <polygon class="f-amber-d" points="116,176 124.7,171 124.7,165 116,170"/>
@@ -296,7 +296,7 @@
               <line class="dwg-hair" x1="113.3" y1="194.4" x2="183.4" y2="234.9"/>
             </g>
 
-            <!-- Substation: three-bay housing on the same slotted base as the module -->
+            <!-- Substation -->
             <g id="stage-substation" class="dwg">
               <polygon class="f-amber" points="290.2,223 357.8,262 357.8,247 290.2,208"/>
               <polygon class="f-amber-d" points="357.8,262 409.8,232 409.8,217 357.8,247"/>
@@ -345,7 +345,7 @@
               <polygon class="f-amber" points="371.6,151 376.5,153.8 371.6,156.6 366.8,153.8"/>
             </g>
 
-            <!-- Block 04: container-sized enclosures -->
+            <!-- Block 04 -->
             <g id="stage-storage" class="dwg" style="--louver:0">
               <g><use href="#enclosure" transform="translate(665.8 116.2) scale(0.07)"/></g>
               <g><use href="#enclosure" transform="translate(690 130.2) scale(0.07)"/></g>
@@ -360,7 +360,7 @@
               <circle id="th-map" class="th-node" cx="541.5" cy="234" r="2.8"/>
             </g>
 
-            <!-- Transmission: lattice tower, tapered arms framed into each side -->
+            <!-- Transmission -->
             <g id="stage-transmission" class="dwg">
               <polygon class="f-amber" points="883,224 889.9,228 889.9,223 883,219"/>
               <polygon class="f-amber-d" points="889.9,228 896.9,224 896.9,219 889.9,223"/>
@@ -433,7 +433,7 @@
               <polygon class="f-top" points="896,61 905.5,66.5 896,72 886.5,66.5"/>
             </g>
 
-            <!-- Demand: low hall with the module bays, roof grid and amber portal -->
+            <!-- Demand -->
             <g id="stage-demand" class="dwg">
               <polygon class="f-face" points="1172.4,176.8 1207.1,196.8 1207.1,104.8 1172.4,84.8"/>
               <polygon class="f-side" points="1207.1,196.8 1236.5,179.8 1236.5,87.8 1207.1,104.8"/>
@@ -501,23 +501,19 @@
           <div class="full fs fs-tile discharge" data-clock><div class="fs-in">
 <div class="device-drawing-wrap">
             <svg class="device-shell-svg" viewBox="0 0 960 576" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <!-- Sleek Thin Pedestal Base  -->
+              <!-- Console stand -->
               <polygon points="318,554 344,540 604,540 578,554" fill="#F0F0F0" stroke="#2B2B2B" stroke-width="0.85" stroke-linejoin="round"/>
               <polygon points="318,554 578,554 578,560 318,560" fill="#EAEAEA" stroke="#2B2B2B" stroke-width="0.85" stroke-linejoin="round"/>
               <rect x="318" y="558" width="260" height="2.5" fill="#F7A93B" stroke="#2B2B2B" stroke-width="0.65"/>
               <polygon points="578,554 604,540 604,546 578,560" fill="#DCDCDC" stroke="#2B2B2B" stroke-width="0.85" stroke-linejoin="round"/>
 
-              <!-- Slender Pedestal Neck sitting cleanly on base -->
               <polygon points="418,522 504,522 504,548 418,548" fill="#EAEAEA" stroke="#2B2B2B" stroke-width="0.85" stroke-linejoin="round"/>
               <polygon points="504,522 514,516 514,542 504,548" fill="#DFDFDF" stroke="#2B2B2B" stroke-width="0.85" stroke-linejoin="round"/>
               <line x1="436" y1="522" x2="436" y2="548" stroke="#A6A6A6" stroke-width="0.55"/>
               <line x1="486" y1="522" x2="486" y2="548" stroke="#A6A6A6" stroke-width="0.55"/>
 
-              <!-- Thin 12px top extruded edge -->
               <polygon points="24,26 36,19 910,19 898,26" fill="#F2F2F2" stroke="#2B2B2B" stroke-width="0.85" stroke-linejoin="round"/>
-              <!-- Thin 12px right extruded side edge -->
               <polygon points="898,26 910,19 910,515 898,522" fill="#E2E2E2" stroke="#2B2B2B" stroke-width="0.85" stroke-linejoin="round"/>
-              <!-- Delicate thin cooling ticks along right edge -->
               <g stroke="#9A9A9A" stroke-width="0.55">
                 <line x1="901" y1="62" x2="907" y2="58.5"/>
                 <line x1="901" y1="70" x2="907" y2="66.5"/>
@@ -525,13 +521,11 @@
                 <line x1="901" y1="86" x2="907" y2="82.5"/>
                 <line x1="901" y1="94" x2="907" y2="90.5"/>
               </g>
-              <!-- Minimal amber power-port detail on lower side edge -->
               <polygon points="902,464 906,461.5 906,482 902,484.5" fill="#F7A93B" stroke="#2B2B2B" stroke-width="0.65"/>
 
-              <!-- Main Front Display Frame (slim 10px side bezel, 18px top, 16px chin) -->
+              <!-- Console screen -->
               <rect x="24" y="26" width="874" height="496" fill="#EAEAEA" stroke="#2B2B2B" stroke-width="0.85"/>
 
-              <!-- Status dot -->
               <circle cx="886" cy="35" r="3.2" fill="#F7A93B" stroke="#2B2B2B" stroke-width="0.7" id="svg-hw-led"/>
               <circle id="th-console" cx="461" cy="22" r="1" fill="none"/>
               <circle id="th-port" class="th-node" cx="904" cy="473" r="3.4"/>
@@ -564,7 +558,7 @@
                     <text id="flow-caption" x="1206" y="758" text-anchor="middle" class="flow-caption">← GRID TO CELL</text>
                   </g>
 
-                  <!-- CONVEYOR BALLS — rendered FIRST (behind cell) -->
+                  <!-- Conveyor -->
                   <g clip-path="url(#flowClip)" aria-hidden="true">
                     <ellipse class="ball" cx="2050" cy="540" rx="100" ry="135"/>
                     <ellipse class="ball" cx="2050" cy="540" rx="100" ry="135"/>
@@ -575,13 +569,12 @@
                     <ellipse class="ball" cx="2050" cy="540" rx="100" ry="135"/>
                   </g>
 
-                  <!-- CELL (painted AFTER balls) -->
+                  <!-- Battery cell -->
                   <rect id="cell-ghost" x="104" y="392" width="400" height="304" rx="48" fill="#F0D9B0" opacity="0.55"/>
                   <g clip-path="url(#cellShape)">
                     <rect id="cell-fill" x="104" y="392" width="348" height="304" fill="url(#cellGrad)"/>
                   </g>
 
-                  <!-- TOP-LEFT cluster -->
                   <circle id="pulse-dot" class="pulse-dot" cx="112" cy="120" r="6" fill="#FBC370" aria-hidden="true"/>
                   <text id="status-label" x="132" y="131" class="title" aria-live="polite">Charging</text>
                   <line x1="104" y1="184" x2="600" y2="184" stroke="#D4D4D4" stroke-width="1"/>
@@ -598,13 +591,13 @@
                     <tspan id="available-energy">290</tspan><tspan font-size="24" fill="#7A7A7A" dx="6" font-weight="400">MWh</tspan>
                   </text>
 
-                  <!-- IN-CELL label + SoC number -->
+                  <!-- Charge level -->
                   <text x="152" y="492" class="cell-label">State of Charge</text>
                   <text x="152" y="600" class="soc-number" aria-live="polite">
                     <tspan id="soc-value">87</tspan><tspan font-size="38" fill="#5A5A5A" font-weight="400" dx="8">%</tspan>
                   </text>
 
-                  <!-- TOP-RIGHT: segmented mode control + Stop -->
+                  <!-- Mode controls -->
                   <g class="segmented" role="radiogroup" aria-label="Operating mode">
                     <rect class="seg-bg" x="1192" y="56" width="480" height="48" rx="24"/>
                     <rect id="seg-highlight" x="1196" y="60" width="152" height="40" rx="20" fill="#FBC370"/>
@@ -632,7 +625,7 @@
                     <text class="btn-stop-text" x="1768" y="86" text-anchor="middle">STOP</text>
                   </g>
 
-                  <!-- BELOW-CELL metrics -->
+                  <!-- Metrics -->
                   <line x1="104" y1="720" x2="600" y2="720" stroke="#D4D4D4" stroke-width="1"/>
 
                   <text x="104" y="760" class="metric-label">Temperature</text>
@@ -658,7 +651,7 @@
 <div class="iso-svg-wrap">
             <svg viewBox="40 -236 1110 806" fill="none" xmlns="http://www.w3.org/2000/svg"
                  role="img" aria-label="A container-sized enclosure cut open to show ten modules in a row, and one module pulled apart into its iron stack and air cathode.">
-              <!-- Enclosure cut open: ten modules in a row, one of them pulled apart -->
+              <!-- Open enclosure -->
 <path class="th-axis" d="M311,48 L669.5,32.3 M449,386 L719.2,154"/>
               <g class="dwg" transform="translate(1052 -105.4) scale(0.36)">
               <polygon class="f-amber" points="-1117.2,645 -893.7,774 -893.7,752 -1117.2,623"/>
@@ -739,7 +732,7 @@
                 <text x="883" y="558" text-anchor="middle">ENCLOSURE</text>
               </g>
 
-              <!-- TOP ISOMETRIC BUSBAR & MECHANICAL CONTACTOR -->
+              <!-- Busbar and contactor -->
               <g id="iso-top-bus">
                 <path d="M121,232 L121,129 L206,80" stroke="#2B2B2B" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
                 <path d="M242,59 L327,10 L327,62"   stroke="#2B2B2B" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
@@ -753,13 +746,9 @@
                 <text id="electron-dir-lbl" class="dwg-label" x="150" y="70" text-anchor="middle">e⁻ IN</text>
               </g>
 
-              <!-- ====================================================
-                   PANEL 3 (BACK-RIGHT): EXACT F1 PROPORTIONS
-                   dx=138, dy=80, H=258 (1:1.87 ratio), thickness dx=7, dy=-4
-              ==================================================== -->
+              <!-- Air cathode -->
               <use href="#f1-module" class="dwg" x="304" y="52"/>
 
-              <!-- Minimalist Isometric O2 Air Flow Indicators off Panel 3 -->
               <g id="iso-o2-layer" transform="translate(0 44)">
                 <g class="iso-o2">
                   <line x1="458" y1="192" x2="490" y2="174" stroke="#2B2B2B" stroke-width="0.8"/>
@@ -776,29 +765,22 @@
                 </g>
               </g>
 
-              <!-- ====================================================
-                   PANEL 2 (CENTER): EXACT F1 OPEN STRUCTURAL FRAME
-                   dx=146, dy=84, H=264 — overlaps cleanly in depth between Panel 1 & Panel 3!
-              ==================================================== -->
+              <!-- Iron stack -->
               <g id="f1-panel-2" stroke="#2B2B2B" stroke-width="0.85" stroke-linejoin="round">
                 <polygon points="174,118 320,202 320,466 174,382" fill="#E8E8E8"/>
                 <polygon points="174,118 182,113 328,197 320,202" fill="#F4F4F4"/>
                 <polygon points="320,202 328,197 328,461 320,466" fill="#DFDFDF"/>
 
-                <!-- Live 24 Isometric Iron Electrode Plates inside the 3 wide vertical bays -->
                 <g id="iso-iron-grid"></g>
 
-                <!-- 2 Slender Vertical Amber Structural Columns -->
                 <polygon points="222,179 227,182 227,398 222,395" fill="#F7A93B" stroke-width="0.65"/>
                 <polygon points="269,206 274,209 274,425 269,422" fill="#F7A93B" stroke-width="0.65"/>
 
-                <!-- 4 Generous Amber Top Manifold Header Blocks -->
                 <polygon points="182,136 193,142 193,174 182,168" fill="#F7A93B" stroke-width="0.7"/>
                 <polygon points="216,156 234,166 234,198 216,188" fill="#F7A93B" stroke-width="0.7"/>
                 <polygon points="263,183 281,193 281,225 263,215" fill="#F7A93B" stroke-width="0.7"/>
                 <polygon points="301,205 312,211 312,243 301,237" fill="#F7A93B" stroke-width="0.7"/>
 
-                <!-- 3 Pairs of Downward Rounded U-Shaped Electrode Nozzles -->
                 <g fill="#F0F0F0" stroke="#2B2B2B" stroke-width="0.7">
                   <path d="M198,145 L198,159 Q200.5,163 203,161 L203,148 Z"/>
                   <path d="M206,150 L206,164 Q208.5,168 211,166 L211,153 Z"/>
@@ -808,14 +790,12 @@
                   <path d="M293,200 L293,214 Q295.5,218 298,216 L298,203 Z"/>
                 </g>
 
-                <!-- Perimeter Structural Frame Overlay -->
                 <polygon points="174,118 320,202 320,216 174,132" fill="#EFEFEF"/>
                 <polygon points="174,364 320,448 320,466 174,382" fill="#EAEAEA"/>
                 <polygon points="174,132 182,136 182,369 174,364" fill="#EFEFEF"/>
                 <polygon points="312,211 320,216 320,448 312,443" fill="#EFEFEF"/>
               </g>
 
-              <!-- Minimalist OH- Ion Drift Markers gliding across Panel 2 -> Panel 3 -->
               <g aria-hidden="true">
                 <g class="iso-ion">
                   <circle cx="290" cy="252" r="2.8" fill="#2B2B2B"/>
@@ -831,13 +811,10 @@
                 </g>
               </g>
 
-              <!-- ====================================================
-                   PANEL 1 (FRONT-LEFT): EXACT F1 PROPORTIONS
-                   dx=138, dy=80, H=258 — overlaps slightly in front of Panel 2!
-              ==================================================== -->
+              <!-- Module -->
               <use href="#f1-module" class="dwg" x="52" y="198"/>
 
-              <!-- Clean Bottom Architectural Leader Callouts -->
+              <!-- Callouts -->
               <text class="dwg-label" x="340" y="398">OH⁻</text>
               <g class="dwg-label">
                 <line x1="112" y1="502" x2="112" y2="544" stroke="#8A8A8A" stroke-width="0.7"/>
@@ -853,7 +830,7 @@
             </svg>
           </div>
           </div></div>
-          <!-- Factory. Layout is illustrative -->
+          <!-- Factory -->
           <div class="full fs fs-tile discharge"><div class="fs-in">
 <svg class="plate" viewBox="-735 -112 1322 760" fill="none" xmlns="http://www.w3.org/2000/svg"
                role="img" aria-label="Form Factory 1 cut open. Iron enters at one end and becomes electrodes, cells and modules, which fill a container-sized battery that leaves by truck.">
@@ -869,7 +846,7 @@
               <line class="dwg-hair" x1="-518.5" y1="299.3" x2="-258.7" y2="449.3"/>
               <line class="road" x1="183.6" y1="-66" x2="586.3" y2="166.5"/>
               <line class="road" x1="112.6" y1="-25" x2="515.3" y2="207.5"/>
-              <!-- Truck: a semi to the same scale as the container, set back along the road -->
+              <!-- Truck -->
               <g transform="translate(-20 -11.5)">
               <polygon class="f-dark" points="419.2,118.1 469.5,147.1 469.5,141.1 419.2,112.1"/>
               <polygon class="f-dark" points="469.5,147.1 496.3,131.6 496.3,125.6 469.5,141.1"/>
@@ -978,7 +955,6 @@
               <polygon class="f-side" points="-84.9,251 -15.6,211 -15.6,203 -84.9,243"/>
               <polygon class="f-top" points="-45,186 -15.6,203 -84.9,243 -114.3,226"/>
               <polygon class="f-amber-d" points="-84.9,251 -15.6,211 -15.6,208.5 -84.9,248.5"/>
-              <!-- Clipped at the container doorway, so modules pass inside instead of over the roof. The first module is already inside, which keeps the loop seamless -->
               <clipPath id="enclosure-door"><polygon points="-47,144.4 -10.8,165.2 -10.8,209.8 -149.4,289.8 -220,289.8 -220,144.4"/></clipPath>
               <g clip-path="url(#enclosure-door)">
               <g class="run" style="--dx:19.57px;--dy:-11.30px">
@@ -1476,7 +1452,7 @@
             </g>
           </svg>
           </div></div>
-          <!-- 100 MW system: 35 power blocks of 64 enclosures -->
+          <!-- 100 MW system -->
           <div class="full fs fs-tile discharge"><div class="fs-in">
 <svg class="plate site-plate" viewBox="-818 -14 2083 1214" fill="none" xmlns="http://www.w3.org/2000/svg"
                role="img" aria-label="A 100 megawatt system seen from above: 35 power blocks of 64 battery enclosures each, with trucks arriving by road.">

@@ -131,7 +131,6 @@
     <script src="js/theme-switcher.js" defer></script>
     <script src="js/case-page.js" defer></script>
     <script type="module">
-      // Inline module so it works over both http:// and local file:// opens
       const container = document.getElementById('about-pretext-container');
       const fallback = document.getElementById('about-fallback');
       const canvas = document.getElementById('about-canvas');
@@ -190,7 +189,6 @@
             }
           }).observe(document.body, { attributes: true });
         } catch {
-          // Keep #about-fallback visible if Pretext fails to load (e.g., offline)
         }
       }
     </script>
