@@ -177,7 +177,6 @@
         <p>Form Energy is an American energy storage technology and manufacturing company that is developing and commercializing a pioneering iron-air battery capable of storing electricity for 100 hours.</p>
         <p>At Form Energy, I contributed to the development and refinement of the brand identity, including branding for sub-brands and designing systems for safety signals, wayfinding, and trade show events. I created cohesive stationery and co-branded assets, ensuring consistency across all touchpoints. Additionally, I developed creative assets for product launches and collaborated on building a web-based hiring system, enhancing the company’s digital infrastructure and recruitment process.</p>
         <p>I was in the middle of transforming the brand. These drawings carry that work forward as one interactive set, following the battery from a single cell to a 100 MW site. The week and the factory layout are illustrative; power ratings follow Form Energy’s public figures.</p>
-        <p><a href="form-system.html">View the full story</a></p>
       </div>
 
       <div class="div2">
@@ -222,18 +221,19 @@
             <!-- Buses: 30-degree runs only, drawn behind the equipment -->
             <g class="dwg">
               <path class="dwg-bus" d="M183.4,236.9 L198.8,245.8 L290.2,193"/>
-              <path class="dwg-flow flow-gen" d="M183.4,236.9 L198.8,245.8 L290.2,193"/>
+              <path id="flow-gen" class="dwg-flow" d="M183.4,236.9 L198.8,245.8 L290.2,193"/>
               <path class="dwg-bus" d="M350,136.5 L350,54.5 L390,31.4 L856,31.4 L896,54.5 L896,66.5"/>
-              <path class="dwg-flow flow-grid" d="M350,136.5 L350,54.5 L390,31.4 L856,31.4 L896,54.5 L896,66.5"/>
+              <path id="flow-direct" class="dwg-flow" d="M350,136.5 L350,54.5 L390,31.4 L856,31.4 L896,54.5 L896,66.5"/>
               <path class="dwg-bus" d="M409.8,206 L449.6,229 L463.1,221.2 M488.1,206.8 L501.6,199"/>
-              <path class="dwg-flow flow-charge-in" d="M409.8,206 L449.6,229 L501.6,199"/>
+              <path id="flow-charge" class="dwg-flow" d="M409.8,206 L449.6,229 L501.6,199"/>
               <circle class="dwg-node" cx="463.1" cy="221.2" r="2.6"/><circle class="dwg-node" cx="488.1" cy="206.8" r="2.6"/>
               <line id="sys-breaker-arm" class="dwg-arm" style="transform-origin:463.1px 221.2px" x1="463.1" y1="221.2" x2="488.1" y2="206.8"/>
               <path class="dwg-bus" d="M778.4,169.2 L819,192.6 L852.7,173.2 L852.7,124.5"/>
-              <path class="dwg-flow flow-discharge-out" d="M778.4,169.2 L819,192.6 L852.7,173.2 L852.7,124.5"/>
+              <path id="flow-supply" class="dwg-flow stored" d="M778.4,169.2 L819,192.6 L852.7,173.2 L852.7,124.5"/>
               <path class="dwg-bus" d="M930.6,135.5 Q1032,151.5 1133.3,122.8"/>
-              <path class="dwg-flow flow-grid" d="M930.6,135.5 Q1032,151.5 1133.3,122.8"/>
+              <path id="flow-direct-2" class="dwg-flow" d="M930.6,135.5 Q1032,151.5 1133.3,122.8"/>
               <path class="dwg-bus" d="M939.3,174.5 Q1023.5,190.5 1107.8,137.5"/>
+              <path id="flow-supply-2" class="dwg-flow stored" d="M939.3,174.5 Q1023.5,190.5 1107.8,137.5"/>
             </g>
 
             <!-- Generation: turbines and a three-bay array -->
@@ -279,6 +279,7 @@
               <polygon class="f-amber" points="136.6,194 206.7,234.5 206.7,230.5 136.6,190"/>
               <polygon class="f-side" points="206.7,234.5 236.1,199.5 236.1,195.5 206.7,230.5"/>
               <polygon class="f-face" points="136.6,190 206.7,230.5 236.1,195.5 166,155"/>
+              <polygon class="pv-lit" points="136.6,190 206.7,230.5 236.1,195.5 166,155"/>
               <line class="dwg-seam" x1="159.9" y1="203.5" x2="189.4" y2="168.5"/>
               <line class="dwg-seam" x1="183.3" y1="217" x2="212.8" y2="182"/>
               <line class="dwg-hair" x1="151.3" y1="172.5" x2="221.4" y2="213"/>
@@ -289,6 +290,7 @@
               <polygon class="f-amber" points="98.6,215.9 168.7,256.4 168.7,252.4 98.6,211.9"/>
               <polygon class="f-side" points="168.7,256.4 198.1,221.4 198.1,217.4 168.7,252.4"/>
               <polygon class="f-face" points="98.6,211.9 168.7,252.4 198.1,217.4 128,176.9"/>
+              <polygon class="pv-lit" points="98.6,211.9 168.7,252.4 198.1,217.4 128,176.9"/>
               <line class="dwg-seam" x1="121.9" y1="225.4" x2="151.4" y2="190.4"/>
               <line class="dwg-seam" x1="145.3" y1="238.9" x2="174.8" y2="203.9"/>
               <line class="dwg-hair" x1="113.3" y1="194.4" x2="183.4" y2="234.9"/>
@@ -351,7 +353,7 @@
               <g><use href="#enclosure" transform="translate(738.5 158.2) scale(0.07)"/></g>
               <g><use href="#enclosure" transform="translate(762.8 172.2) scale(0.07)"/></g>
               <g><use href="#enclosure" transform="translate(579.8 165.8) scale(0.07)"/></g>
-              <g class="active"><use href="#enclosure" transform="translate(604 179.8) scale(0.07)"/></g>
+              <g><use href="#enclosure" transform="translate(604 179.8) scale(0.07)"/></g>
               <g><use href="#enclosure" transform="translate(628.3 193.8) scale(0.07)"/></g>
               <g><use href="#enclosure" transform="translate(652.5 207.8) scale(0.07)"/></g>
               <g><use href="#enclosure" transform="translate(676.8 221.8) scale(0.07)"/></g>
@@ -442,6 +444,14 @@
               <line class="dwg-hair" x1="1207.1" y1="119.8" x2="1236.5" y2="102.8"/>
               <polygon class="f-amber" points="1172.4,89.8 1207.1,109.8 1207.1,104.8 1172.4,84.8"/>
               <polygon class="f-amber-d" points="1207.1,109.8 1236.5,92.8 1236.5,87.8 1207.1,104.8"/>
+              <polygon class="win" points="1177.5,105.7 1186.5,110.9 1186.5,119.9 1177.5,114.7"/>
+              <polygon class="win" points="1193,114.7 1202,119.9 1202,128.9 1193,123.7"/>
+              <polygon class="win" points="1177.5,120.7 1186.5,125.9 1186.5,134.9 1177.5,129.7"/>
+              <polygon class="win" points="1193,129.7 1202,134.9 1202,143.9 1193,138.7"/>
+              <polygon class="win" points="1211.5,120.3 1219.5,115.6 1219.5,124.6 1211.5,129.3"/>
+              <polygon class="win" points="1224,113.0 1232,108.4 1232,117.4 1224,122.0"/>
+              <polygon class="win" points="1211.5,135.3 1219.5,130.6 1219.5,139.6 1211.5,144.3"/>
+              <polygon class="win" points="1224,128.0 1232,123.4 1232,132.4 1224,137.0"/>
               <polygon class="f-face" points="1063.7,206 1160.7,262 1160.7,216 1063.7,160"/>
               <polygon class="f-side" points="1160.7,262 1240.3,216 1240.3,170 1160.7,216"/>
               <polygon class="f-top" points="1143.3,114 1240.3,170 1160.7,216 1063.7,160"/>
@@ -457,6 +467,13 @@
               <line class="dwg-seam" x1="1187.2" y1="241.7" x2="1187.2" y2="213.7"/>
               <polygon class="f-amber" points="1063.7,206 1160.7,262 1160.7,257 1063.7,201"/>
               <polygon class="f-amber-d" points="1160.7,262 1240.3,216 1240.3,211 1160.7,257"/>
+              <polygon class="win" points="1068.5,181.3 1078.0,186.8 1078.0,200.8 1068.5,195.3"/>
+              <polygon class="win" points="1082,189.1 1091.5,194.6 1091.5,208.6 1082,203.1"/>
+              <polygon class="win" points="1133,218.5 1142.5,224.0 1142.5,238.0 1133,232.5"/>
+              <polygon class="win" points="1146.5,226.3 1156.0,231.8 1156.0,245.8 1146.5,240.3"/>
+              <polygon class="win" points="1165.5,231.7 1182.5,221.9 1182.5,235.9 1165.5,245.7"/>
+              <polygon class="win" points="1192,216.4 1209,206.6 1209,220.6 1192,230.4"/>
+              <polygon class="win" points="1218.5,201.1 1235.5,191.3 1235.5,205.3 1218.5,215.1"/>
               <polygon class="f-slot" points="1102.5,228.4 1121.9,239.6 1121.9,213.6 1102.5,202.4"/>
               <polygon class="f-amber" points="1102.5,228.4 1102.5,202.4 1121.9,213.6 1121.9,239.6 1118.9,237.9 1118.9,215.3 1105.4,207.5 1105.4,230.1"/>
               <polygon class="f-amber" points="1102.3,150.5 1107.8,153.7 1107.8,150.7 1102.3,147.5"/>
@@ -514,8 +531,7 @@
               <!-- Main Front Display Frame (slim 10px side bezel, 18px top, 16px chin) -->
               <rect x="24" y="26" width="874" height="496" fill="#EAEAEA" stroke="#2B2B2B" stroke-width="0.85"/>
 
-              <!-- Top Slim Hardware Micro-Engraving & Status Dot -->
-              <text x="36" y="39" class="dwg-engraving">FORM ENERGY</text>
+              <!-- Status dot -->
               <circle cx="886" cy="35" r="3.2" fill="#F7A93B" stroke="#2B2B2B" stroke-width="0.7" id="svg-hw-led"/>
               <circle id="th-console" cx="461" cy="22" r="1" fill="none"/>
               <circle id="th-port" class="th-node" cx="904" cy="473" r="3.4"/>
@@ -853,6 +869,11 @@
               <line class="dwg-hair" x1="-518.5" y1="299.3" x2="-258.7" y2="449.3"/>
               <line class="road" x1="183.6" y1="-66" x2="586.3" y2="166.5"/>
               <line class="road" x1="112.6" y1="-25" x2="515.3" y2="207.5"/>
+              <!-- Truck: a semi to the same scale as the container, set back along the road -->
+              <g transform="translate(-20 -11.5)">
+              <polygon class="f-dark" points="419.2,118.1 469.5,147.1 469.5,141.1 419.2,112.1"/>
+              <polygon class="f-dark" points="469.5,147.1 496.3,131.6 496.3,125.6 469.5,141.1"/>
+              <polygon class="f-dark" points="419.2,112.1 469.5,141.1 496.3,125.6 446.1,96.6"/>
               <polygon class="f-dark" points="269.7,36 469,151 469,144.5 269.7,29.5"/>
               <polygon class="f-dark" points="469,151 500.6,132.7 500.6,126.3 469,144.5"/>
               <polygon class="f-dark" points="301.4,11.3 500.6,126.3 469,144.5 269.7,29.5"/>
@@ -875,38 +896,48 @@
               <line class="dwg-seam" x1="424.3" y1="114.9" x2="424.3" y2="65.2"/>
               <line class="dwg-seam" x1="443.8" y1="126.2" x2="443.8" y2="76.5"/>
               <line class="dwg-seam" x1="482.9" y1="126.2" x2="482.9" y2="76.5"/>
-                <circle class="f-dark" transform="matrix(0.8660 0.5 0 1 275.3 41.4)" r="8.6"/>
-                <circle class="f-top" transform="matrix(0.8660 0.5 0 1 275.3 41.4)" r="3.6"/>
-                <circle class="f-dark" transform="matrix(0.8660 0.5 0 1 291.1 50.5)" r="8.6"/>
-                <circle class="f-top" transform="matrix(0.8660 0.5 0 1 291.1 50.5)" r="3.6"/>
-              <polygon class="f-dark" points="454.1,142.4 519.2,180 519.2,173.6 454.1,135.9"/>
-              <polygon class="f-dark" points="519.2,180 550.9,161.8 550.9,155.3 519.2,173.6"/>
-              <polygon class="f-dark" points="485.7,117.7 550.9,155.3 519.2,173.6 454.1,135.9"/>
-              <polygon class="f-side" points="557.4,155.8 557.4,130 520.2,151.5 520.2,177.3"/>
-              <polygon class="f-side" points="557.4,130 555.5,124.7 518.3,146.2 520.2,151.5"/>
-              <polygon class="f-top" points="555.5,124.7 538.8,110.7 501.5,132.2 518.3,146.2"/>
-              <polygon class="f-side" points="538.8,110.7 531.3,79.5 494.1,101 501.5,132.2"/>
-              <polygon class="f-top" points="531.3,79.5 513.6,69.3 476.4,90.8 494.1,101"/>
-              <polygon class="f-face" points="520.2,177.3 520.2,151.5 518.3,146.2 501.5,132.2 494.1,101 476.4,90.8 471.7,93.5 471.7,149.4"/>
-              <polygon class="f-glass" points="529.2,85 498,103 503.9,128 535.2,109.9"/>
-              <line class="dwg-seam" x1="513.6" y1="94" x2="519.6" y2="118.9"/>
-              <line class="dwg-seam" x1="546.6" y1="153.5" x2="531" y2="162.5"/>
-              <line class="dwg-seam" x1="546.6" y1="148.6" x2="531" y2="157.7"/>
-              <line class="dwg-seam" x1="546.6" y1="143.8" x2="531" y2="152.8"/>
-              <line class="dwg-seam" x1="546.6" y1="139" x2="531" y2="148"/>
-              <polygon class="f-amber" points="555.2,144.2 549.7,147.4 549.7,139.8 555.2,136.7"/>
-              <polygon class="f-amber" points="527.8,160 522.4,163.2 522.4,155.6 527.8,152.5"/>
-              <polygon class="f-glass" points="482,117.7 482,100.5 492.7,106.7 497.8,126.8"/>
-              <polygon class="none" points="480.1,149.9 480.1,97.2 493.6,105 499.7,130 499.7,161.2"/>
-              <line class="dwg-seam" x1="482.9" y1="124.7" x2="487.6" y2="127.3"/>
-              <polygon class="f-amber" points="471.7,149.4 471.7,145.1 520.2,173 520.2,177.3"/>
-              <polygon class="f-amber-d" points="520.2,177.3 557.4,155.8 557.4,151.5 520.2,173"/>
-                <circle class="f-dark" transform="matrix(0.8660 0.5 0 1 461.5 148.8)" r="8.6"/>
-                <circle class="f-top" transform="matrix(0.8660 0.5 0 1 461.5 148.8)" r="3.6"/>
-                <circle class="f-dark" transform="matrix(0.8660 0.5 0 1 476.4 157.4)" r="8.6"/>
-                <circle class="f-top" transform="matrix(0.8660 0.5 0 1 476.4 157.4)" r="3.6"/>
-                <circle class="f-dark" transform="matrix(0.8660 0.5 0 1 507.1 175.2)" r="8.6"/>
-                <circle class="f-top" transform="matrix(0.8660 0.5 0 1 507.1 175.2)" r="3.6"/>
+                <circle class="f-dark" transform="matrix(0.8660 0.5 0 1 285.9 47.5)" r="8.6"/>
+                <circle class="f-top" transform="matrix(0.8660 0.5 0 1 285.9 47.5)" r="3.6"/>
+                <circle class="f-dark" transform="matrix(0.8660 0.5 0 1 302.8 57.2)" r="8.6"/>
+                <circle class="f-top" transform="matrix(0.8660 0.5 0 1 302.8 57.2)" r="3.6"/>
+              <polygon class="f-dark" points="469.5,147.1 483.3,155.1 483.3,149.1 469.5,141.1"/>
+              <polygon class="f-dark" points="483.3,155.1 510.2,139.6 510.2,133.6 483.3,149.1"/>
+              <polygon class="f-dark" points="469.5,141.1 483.3,149.1 510.2,133.6 496.3,125.6"/>
+              <polygon class="f-iron" points="469.5,146.1 472.9,148.1 472.9,88.1 469.5,86.1"/>
+              <polygon class="f-iron-d" points="472.9,148.1 476.4,146.1 476.4,86.1 472.9,88.1"/>
+              <polygon class="f-top" points="469.5,86.1 472.9,88.1 476.4,86.1 472.9,84.1"/>
+              <polygon class="f-top" points="474.7,98.1 489.4,104.6 528.4,82.1 513.6,75.6"/>
+              <polygon class="f-top" points="489.4,104.6 497.2,114.1 536.1,91.6 528.4,82.1"/>
+              <polygon class="f-side" points="497.2,114.1 505.8,140.1 544.8,117.6 536.1,91.6"/>
+              <polygon class="f-top" points="505.8,140.1 532.7,160.6 571.6,138.1 544.8,117.6"/>
+              <polygon class="f-top" points="532.7,160.6 537.0,168.1 576.0,145.6 571.6,138.1"/>
+              <polygon class="f-side" points="537.0,168.1 537.9,188.6 576.8,166.1 576.0,145.6"/>
+              <polygon class="f-glass" points="501.7,115.2 508.3,135.0 540.3,116.5 533.7,96.7"/>
+              <line class="dwg-seam" x1="517.7" y1="106.0" x2="524.3" y2="125.7"/>
+              <polygon class="f-dark" points="511.5,177.3 511.5,166.3 531.4,177.8 531.4,188.8" stroke="none"/>
+              <polygon class="f-face" points="474.7,156.1 474.7,98.1 489.4,104.6 497.2,114.1 505.8,140.1 532.7,160.6 537.0,168.1 537.9,188.6 537.9,192.6 531.4,188.8 531.2,186.7 530.5,184.1 529.5,181.4 528.1,178.8 526.4,176.4 524.5,174.3 522.5,172.7 520.4,171.5 518.3,170.8 516.4,170.7 514.8,171.1 513.4,172.1 512.3,173.6 511.7,175.5 511.5,177.3"/>
+              <polygon class="none" points="480.7,156.6 480.7,106.6 495.0,114.8 503.7,140.8 503.7,155.8 503.7,169.8"/>
+              <polygon class="f-glass" points="482.9,126.8 482.9,110.3 493.7,116.6 500.6,137.1"/>
+              <line class="dwg-seam" x1="483.3" y1="134.1" x2="487.6" y2="136.6"/>
+              <polygon class="f-amber" points="474.7,156.1 511.5,177.3 511.5,173.3 474.7,152.1"/>
+              <polygon class="f-amber" points="531.4,188.8 537.9,192.6 537.9,188.6 530.6,184.4"/>
+              <polygon class="f-amber-d" points="537.9,192.6 576.8,170.1 576.8,166.1 537.9,188.6"/>
+              <polygon class="f-glass" points="548.1,178.5 566.3,168.0 565.7,154.7 547.5,165.2"/>
+              <line class="dwg-seam" x1="551.7" y1="176.4" x2="551.2" y2="163.1"/>
+              <line class="dwg-seam" x1="555.4" y1="174.3" x2="554.8" y2="161.0"/>
+              <line class="dwg-seam" x1="559.0" y1="172.2" x2="558.4" y2="158.9"/>
+              <line class="dwg-seam" x1="562.6" y1="170.1" x2="562.1" y2="156.8"/>
+              <polygon class="f-amber" points="540.2,180.9 545.0,178.2 544.7,171.0 539.9,173.8"/>
+              <polygon class="f-amber" points="569.2,164.2 574.0,161.4 573.7,154.3 568.9,157.0"/>
+              <polygon class="f-iron" points="480.7,164.1 499.8,175.1 499.8,169.6 480.7,158.6"/>
+              <polygon class="f-iron-d" points="499.8,175.1 505.8,171.6 505.8,166.1 499.8,169.6"/>
+              <circle class="f-dark" transform="matrix(0.8660 0.5 0 1 423.6 127.0)" r="8.6"/>
+              <circle class="f-top" transform="matrix(0.8660 0.5 0 1 423.6 127.0)" r="3.6"/>
+              <circle class="f-dark" transform="matrix(0.8660 0.5 0 1 440.5 136.8)" r="8.6"/>
+              <circle class="f-top" transform="matrix(0.8660 0.5 0 1 440.5 136.8)" r="3.6"/>
+              <circle class="f-dark" transform="matrix(0.8660 0.5 0 1 521.4 183.5)" r="8.6"/>
+              <circle class="f-top" transform="matrix(0.8660 0.5 0 1 521.4 183.5)" r="3.6"/>
+              </g>
               <polygon class="f-face" points="17.3,-10 -585.4,338 -585.4,252 17.3,-96"/>
               <line class="dwg-hair" x1="-0.9" y1="0.5" x2="-0.9" y2="-85.5"/>
               <line class="dwg-hair" x1="-19.2" y1="11.1" x2="-19.2" y2="-74.9"/>
@@ -947,11 +978,16 @@
               <polygon class="f-side" points="-84.9,251 -15.6,211 -15.6,203 -84.9,243"/>
               <polygon class="f-top" points="-45,186 -15.6,203 -84.9,243 -114.3,226"/>
               <polygon class="f-amber-d" points="-84.9,251 -15.6,211 -15.6,208.5 -84.9,248.5"/>
+              <!-- Clipped at the container doorway, so modules pass inside instead of over the roof. The first module is already inside, which keeps the loop seamless -->
+              <clipPath id="enclosure-door"><polygon points="-47,144.4 -10.8,165.2 -10.8,209.8 -149.4,289.8 -220,289.8 -220,144.4"/></clipPath>
+              <g clip-path="url(#enclosure-door)">
               <g class="run" style="--dx:19.57px;--dy:-11.30px">
+                <use href="#module-box" transform="translate(-42.4 142.4) scale(0.175)"/>
                 <use href="#module-box" transform="translate(-62 153.7) scale(0.175)"/>
                 <use href="#module-box" transform="translate(-81.6 164.9) scale(0.175)"/>
                 <use href="#module-box" transform="translate(-101.2 176.2) scale(0.175)"/>
                 <use href="#module-box" transform="translate(-120.7 187.6) scale(0.175)"/>
+              </g>
               </g>
               <polygon class="f-face" points="-181.9,259 -135.1,286 -135.1,222 -181.9,195"/>
               <polygon class="f-side" points="-135.1,286 -76.2,252 -76.2,188 -135.1,222"/>
